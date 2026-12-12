@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</title>
-<link rel="icon" type="image/jpeg" href="logo.jpg">
-<link rel="apple-touch-icon" href="logo.jpg">
+<link rel="icon" type="image/jpeg" href="logoparapestañas.jpg">
+<link rel="shortcut icon" type="image/jpeg" href="logoparapestañas.jpg">
+<link rel="apple-touch-icon" href="logoparapestañas.jpg">
 <meta name="description" content="Team Lazarus RED: plataforma exclusiva para mayores de 18 años, comunidad oficial, planes VIP y contenido RED.">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,15 +14,15 @@
 <style>
 :root{
   box-sizing:border-box;
-  --bg:#080506;
-  --bg-sec:rgba(13, 9, 10, 0.96);
-  --card:rgba(21, 14, 16, 0.92);
-  --card-solid:#140e10;
-  --hover:rgba(255,255,255,0.08);
-  --glass:rgba(255,255,255,0.05);
+  --bg:#070506;
+  --bg-sec:rgba(12, 8, 10, 0.96);
+  --card:#120c0e;
+  --card-2:#191114;
+  --hover:rgba(255,255,255,0.07);
+  --glass:rgba(255,255,255,0.045);
   --tx:#ffffff;
-  --mu:#a8989c;
-  --bd:rgba(255,255,255,0.1);
+  --mu:#9f8f93;
+  --bd:rgba(255,255,255,0.09);
   --ac:#e11d48;
   --ac2:#9f1239;
   --pink:#fb7185;
@@ -29,14 +30,14 @@
   --ok:#10b981;
   --tg:#24A1DE;
   --wa:#25D366;
-  --sb-w:275px;
-  --hd-h:62px;
+  --sb-w:272px;
+  --hd-h:64px;
 }
 :root[data-theme="light"]{
   --bg:#f4f0f1;
   --bg-sec:rgba(255,255,255,0.96);
-  --card:rgba(255,255,255,0.95);
-  --card-solid:#ffffff;
+  --card:#ffffff;
+  --card-2:#f8f5f6;
   --hover:rgba(0,0,0,0.05);
   --glass:rgba(0,0,0,0.04);
   --tx:#140e10;
@@ -65,14 +66,14 @@ body{
   pointer-events:none;
 }
 .toast{
-  background:rgba(20,14,16,0.96);
-  border:1px solid var(--ac);
+  background:rgba(18,12,14,0.97);
+  border:1px solid rgba(225,29,72,0.6);
   color:#fff;
-  padding:10px 16px;
-  border-radius:10px;
+  padding:11px 16px;
+  border-radius:12px;
   font-size:13px;
   font-weight:600;
-  box-shadow:0 10px 30px rgba(0,0,0,0.65);
+  box-shadow:0 12px 32px rgba(0,0,0,0.75);
   animation:slideUp .25s ease;
 }
 @keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
@@ -82,35 +83,35 @@ body{
   position:fixed;
   inset:0;
   z-index:999;
-  background:radial-gradient(circle at 50% 25%, rgba(65,12,24,0.94) 0%, rgba(8,5,6,0.99) 75%);
+  background:radial-gradient(circle at 50% 25%, rgba(72,12,26,0.94) 0%, rgba(7,5,6,0.99) 75%);
   display:flex;
   align-items:center;
   justify-content:center;
   padding:20px;
-  backdrop-filter:blur(12px);
+  backdrop-filter:blur(14px);
 }
 .age-box{
   max-width:430px;
   width:100%;
-  background:rgba(18, 12, 14, 0.96);
+  background:linear-gradient(180deg, #170f12 0%, #0f090b 100%);
   border:1px solid rgba(225, 29, 72, 0.45);
-  border-radius:20px;
-  padding:30px 24px;
+  border-radius:22px;
+  padding:32px 24px;
   text-align:center;
-  box-shadow:0 24px 60px rgba(0,0,0,0.85);
+  box-shadow:0 28px 70px rgba(0,0,0,0.9);
 }
 .age-box img{
-  width:88px;
-  height:88px;
+  width:90px;
+  height:90px;
   border-radius:50%;
   object-fit:cover;
   border:3px solid var(--ac);
-  box-shadow:0 0 25px rgba(225, 29, 72, 0.55);
+  box-shadow:0 0 28px rgba(225, 29, 72, 0.55);
   margin-bottom:14px;
 }
 .age-pill{
   display:inline-block;
-  background:rgba(225, 29, 72, 0.18);
+  background:rgba(225, 29, 72, 0.16);
   color:var(--pink);
   border:1px solid rgba(225, 29, 72, 0.45);
   font-size:11px;
@@ -121,9 +122,9 @@ body{
   margin-bottom:10px;
 }
 .age-box h2{margin:0 0 8px;font-size:23px;color:#fff}
-.age-box p{margin:0 0 20px;color:#c2b2b6;font-size:13.5px;line-height:1.55}
+.age-box p{margin:0 0 22px;color:#c2b2b6;font-size:13.5px;line-height:1.55}
 .age-btns{display:flex;flex-direction:column;gap:10px}
-.age-btns button{width:100%;padding:12px;font-size:14px;border-radius:10px}
+.age-btns button{width:100%;padding:12px;font-size:14px;border-radius:11px}
 
 /* BARRA SUPERIOR */
 header{
@@ -139,89 +140,114 @@ header{
   gap:12px;
   padding:0 16px;
   background:var(--bg-sec);
-  backdrop-filter:blur(18px);
+  backdrop-filter:blur(20px);
   border-bottom:1px solid var(--bd);
 }
 .hd-left{display:flex;align-items:center;gap:12px;flex-shrink:0}
 .icon-btn{
-  width:36px;
-  height:36px;
-  border-radius:8px;
-  background:transparent;
+  width:38px;
+  height:38px;
+  border-radius:10px;
+  background:var(--glass);
   color:var(--tx);
-  border:1px solid transparent;
+  border:1px solid var(--bd);
   box-shadow:none;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:17px;
+  font-size:16px;
   padding:0;
   cursor:pointer;
-  transition:.15s;
+  transition:.18s;
 }
-.icon-btn:hover{background:var(--hover);border-color:var(--bd);transform:none;box-shadow:none}
+.icon-btn:hover{background:var(--hover);border-color:rgba(225,29,72,0.45);transform:none;box-shadow:none}
 
 .logo{
   display:flex;
   align-items:center;
-  gap:8px;
+  gap:10px;
   cursor:pointer;
   text-decoration:none;
   color:var(--tx);
   font-size:18px;
   font-weight:800;
   white-space:nowrap;
+  transition:transform .2s ease;
 }
-.logo img{
-  width:34px;
-  height:34px;
+.logo:hover{transform:scale(1.02)}
+.logo-ring{
+  position:relative;
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  padding:2px;
+  background:linear-gradient(135deg,#ff2e5b,#9f1239,#f59e0b);
+  box-shadow:0 0 14px rgba(225,29,72,0.45);
+  flex-shrink:0;
+}
+.logo-ring img{
+  width:100%;
+  height:100%;
   border-radius:50%;
   object-fit:cover;
-  border:2px solid var(--ac);
+  display:block;
+  background:#000;
 }
-.logo b{
-  background:var(--ac);
+.red-tag-brand{
+  background:linear-gradient(135deg,#e11d48,#9f1239);
   color:#fff;
-  padding:2px 7px;
-  border-radius:5px;
+  padding:3px 8px;
+  border-radius:6px;
   font-size:11px;
   font-weight:800;
-  letter-spacing:.5px;
+  letter-spacing:.7px;
+  border:1px solid rgba(255,255,255,0.18);
+  box-shadow:0 2px 10px rgba(225,29,72,0.4);
 }
 
 .hd-badges{
   display:flex;
   align-items:center;
-  gap:10px;
-  font-size:12px;
+  gap:8px;
+  font-size:11.5px;
   color:var(--mu);
-  font-weight:600;
-  padding-left:6px;
+  font-weight:700;
+  padding-left:10px;
   border-left:1px solid var(--bd);
 }
-.hd-badges span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.hd-badges span{
+  background:var(--glass);
+  border:1px solid var(--bd);
+  padding:4px 8px;
+  border-radius:7px;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  white-space:nowrap;
+}
 
 /* BUSCADOR */
-.hd-center{flex:1;max-width:480px;display:flex;align-items:center}
+.hd-center{flex:1;max-width:470px;display:flex;align-items:center}
 .search-wrap{
   display:flex;
   width:100%;
   background:#ffffff;
   border:2px solid transparent;
-  border-radius:8px;
+  border-radius:10px;
   overflow:hidden;
   transition:border-color .2s, box-shadow .2s;
+  box-shadow:0 2px 10px rgba(0,0,0,0.25);
 }
 :root[data-theme="light"] .search-wrap{border-color:#d4d0d1}
-.search-wrap:focus-within{border-color:var(--ac);box-shadow:0 0 0 3px rgba(225,29,72,0.25)}
+.search-wrap:focus-within{border-color:var(--ac);box-shadow:0 0 0 3px rgba(225,29,72,0.28)}
 .search-wrap input{
   flex:1;
   border:0;
   background:transparent;
   color:#111111;
-  padding:8px 13px;
+  padding:8px 14px;
   font:inherit;
-  font-size:14.5px;
+  font-size:14px;
   font-weight:500;
   outline:none;
   min-width:0;
@@ -229,17 +255,42 @@ header{
 .search-wrap input::placeholder{color:#6b7280}
 .search-wrap button{
   border-radius:0;
-  background:#e5e7eb;
+  background:#f1f5f9;
   color:#111111;
-  border-left:1px solid #d1d5db;
+  border-left:1px solid #e2e8f0;
   padding:0 15px;
   box-shadow:none;
   font-size:15px;
 }
 .search-wrap button::after{display:none}
-.search-wrap button:hover{background:#d1d5db;transform:none;box-shadow:none}
+.search-wrap button:hover{background:#e2e8f0;transform:none;box-shadow:none}
 
 .hd-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+
+/* CRONÓMETRO VIP DE CABECERA MEJORADO (COHERENTE CON EL TEMA) */
+.vip-timer-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  background:linear-gradient(135deg, rgba(225,29,72,0.18), rgba(245,158,11,0.12));
+  border:1px solid rgba(225,29,72,0.55);
+  color:#fff;
+  padding:6px 12px;
+  border-radius:10px;
+  font-size:12px;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  cursor:pointer;
+  box-shadow:0 0 16px rgba(225,29,72,0.2);
+  transition:transform .15s, border-color .2s;
+  white-space:nowrap;
+}
+.vip-timer-pill:hover{transform:translateY(-1px);border-color:var(--gold)}
+.vip-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 8px var(--gold);
+}
 
 /* BOTONES ANIMADOS */
 button,.btn-link{
@@ -276,14 +327,14 @@ button:hover::after,.btn-link:hover::after{left:150%}
 button:hover,.btn-link:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(225,29,72,0.48)}
 button:active,.btn-link:active{transform:scale(0.96)}
 
-button.btn-white{background:#f3f4f6;color:#111111;box-shadow:0 2px 8px rgba(0,0,0,0.25)}
+button.btn-white{background:#f8fafc;color:#0f172a;box-shadow:0 2px 10px rgba(0,0,0,0.25)}
 button.btn-white:hover{background:#ffffff;box-shadow:0 5px 16px rgba(255,255,255,0.22)}
 button.btn-text{background:transparent;color:var(--tx);box-shadow:none;padding:8px 10px}
 button.btn-text::after{display:none}
 button.btn-text:hover{color:var(--pink);background:var(--hover);transform:none;box-shadow:none}
 
-button.g,.btn-link.g{background:rgba(255,255,255,0.07);color:var(--tx);border:1px solid rgba(255,255,255,0.15);box-shadow:none}
-button.g:hover,.btn-link.g:hover{background:rgba(255,255,255,0.14);border-color:rgba(255,255,255,0.3)}
+button.g,.btn-link.g{background:rgba(255,255,255,0.06);color:var(--tx);border:1px solid rgba(255,255,255,0.14);box-shadow:none}
+button.g:hover,.btn-link.g:hover{background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.28)}
 button.on{background:var(--tx);color:var(--bg);box-shadow:none}
 button.gr{background:linear-gradient(135deg,#10b981,#047857);box-shadow:0 4px 14px rgba(16,185,129,0.32)}
 .btn-tg{background:linear-gradient(135deg,#24A1DE,#1674a3);box-shadow:0 4px 14px rgba(36,161,222,0.35)}
@@ -292,7 +343,6 @@ button.gr{background:linear-gradient(135deg,#10b981,#047857);box-shadow:0 4px 14
 .btn-wa:hover{box-shadow:0 8px 22px rgba(37,211,102,0.55)}
 .btn-google{background:#fff;color:#1f1f1f;border:1px solid #dadce0;box-shadow:0 2px 8px rgba(0,0,0,0.25)}
 
-/* PULSO SUAVE EN BOTONES DE ACCIÓN DESTACADOS */
 @keyframes pulseGlow{
   0%,100%{box-shadow:0 4px 14px rgba(225,29,72,0.35)}
   50%{box-shadow:0 4px 22px rgba(225,29,72,0.68)}
@@ -306,7 +356,7 @@ button.gr{background:linear-gradient(135deg,#10b981,#047857);box-shadow:0 4px 14
 /* LAYOUT PRINCIPAL */
 .layout{display:flex;padding-top:var(--hd-h);min-height:100vh}
 
-/* BARRA LATERAL CON fondototal.jpg + PROMO NAVIDAD + CONTACTO */
+/* BARRA LATERAL CON fondototal.jpg + ESTADO COLAPSADO CORREGIDO */
 aside.sidebar{
   position:fixed;
   top:var(--hd-h);
@@ -317,7 +367,7 @@ aside.sidebar{
   background-image:linear-gradient(180deg, rgba(10,6,7,0.82) 0%, rgba(12,7,9,0.88) 50%, rgba(8,5,6,0.95) 100%), url('fondototal.jpg');
   background-size:cover;
   background-position:center;
-  border-right:1px solid rgba(225,29,72,0.28);
+  border-right:1px solid rgba(225,29,72,0.26);
   padding:14px 12px;
   overflow-y:auto;
   z-index:35;
@@ -329,17 +379,33 @@ aside.sidebar{
 aside.sidebar::-webkit-scrollbar{width:4px}
 aside.sidebar::-webkit-scrollbar-thumb{background:rgba(225,29,72,0.4);border-radius:99px}
 
-body.sb-collapsed aside.sidebar{width:70px;padding:14px 6px}
-body.sb-collapsed main{margin-left:70px}
-body.sb-collapsed .sb-txt, body.sb-collapsed .sb-sec-title, body.sb-collapsed .sb-foot, body.sb-collapsed .sb-card{display:none}
-body.sb-collapsed .sb-item{justify-content:center;padding:12px 0}
+/* COLAPSADO LIMPIO SIN BORDES CORTADOS */
+body.sb-collapsed aside.sidebar{width:68px;padding:14px 10px;align-items:center}
+body.sb-collapsed main{margin-left:68px}
+body.sb-collapsed .sb-txt,
+body.sb-collapsed .sb-sec-title,
+body.sb-collapsed .sb-foot,
+body.sb-collapsed .sb-card{display:none}
+body.sb-collapsed .sb-hr{width:32px;margin:8px auto}
+body.sb-collapsed .sb-item{
+  width:44px;
+  height:44px;
+  padding:0;
+  justify-content:center;
+  border-radius:12px;
+  border-left:0 !important;
+}
+body.sb-collapsed .sb-item.act{
+  background:linear-gradient(135deg,#e11d48,#9f1239);
+  box-shadow:0 4px 14px rgba(225,29,72,0.45);
+}
 
 .sb-item{
   display:flex;
   align-items:center;
   gap:12px;
-  padding:9px 13px;
-  border-radius:10px;
+  padding:10px 13px;
+  border-radius:11px;
   color:#f5ecee;
   font-size:13.5px;
   font-weight:600;
@@ -348,12 +414,18 @@ body.sb-collapsed .sb-item{justify-content:center;padding:12px 0}
   transition:background .15s, transform .15s, color .15s;
 }
 .sb-item:hover{background:rgba(255,255,255,0.1);transform:translateX(3px)}
-.sb-item.act{background:linear-gradient(90deg, rgba(225,29,72,0.32), rgba(225,29,72,0.08));color:#fff;border-left:3px solid var(--ac)}
-.sb-ico{font-size:16px;width:22px;text-align:center;flex-shrink:0}
+body.sb-collapsed .sb-item:hover{transform:scale(1.06)}
+.sb-item.act{background:linear-gradient(90deg, rgba(225,29,72,0.34), rgba(225,29,72,0.08));color:#fff;border-left:3px solid var(--ac)}
+.sb-ico{
+  width:22px;height:22px;
+  display:inline-flex;align-items:center;justify-content:center;
+  flex-shrink:0;color:var(--pink);
+}
+.sb-item.act .sb-ico{color:#fff}
 .sb-hr{border:0;border-top:1px solid rgba(255,255,255,0.12);margin:8px 4px}
 .sb-sec-title{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.9px;color:#cbb8bc;padding:4px 10px}
 
-/* TARJETA NAVIDEÑA Y CRONÓMETRO MEJORADO DENTRO DE LA BARRA LATERAL */
+/* TARJETA NAVIDEÑA Y CRONÓMETRO EN BARRA LATERAL */
 .sb-card{
   background:linear-gradient(155deg, rgba(28,11,16,0.92), rgba(14,8,10,0.94)), url('barra.jpg') center/cover;
   border:1px solid rgba(225,29,72,0.45);
@@ -380,7 +452,6 @@ body.sb-collapsed .sb-item{justify-content:center;padding:12px 0}
 .sb-card h4{margin:0 0 4px;font-size:13.5px;color:#fff;line-height:1.3}
 .sb-card p{margin:0 0 10px;font-size:11.5px;color:#d6c6ca;line-height:1.4}
 
-/* CRONÓMETRO ESTILIZADO EN BLOQUES */
 .cd-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -388,12 +459,12 @@ body.sb-collapsed .sb-item{justify-content:center;padding:12px 0}
   margin-bottom:10px;
 }
 .cd-unit{
-  background:rgba(10,5,7,0.78);
-  border:1px solid rgba(225,29,72,0.42);
+  background:rgba(10,5,7,0.82);
+  border:1px solid rgba(225,29,72,0.45);
   border-radius:9px;
   padding:6px 4px;
   text-align:center;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,0.08);
+  font-variant-numeric:tabular-nums;
 }
 .cd-unit b{display:block;font-size:14px;font-weight:800;color:#fff;line-height:1.1}
 .cd-unit span{font-size:9.5px;text-transform:uppercase;color:var(--pink);font-weight:700;letter-spacing:.5px}
@@ -447,7 +518,7 @@ main{
 
 @media (max-width:960px){.hd-badges{display:none}}
 @media (max-width:900px){
-  aside.sidebar{transform:translateX(-100%);width:275px !important;bottom:60px}
+  aside.sidebar{transform:translateX(-100%);width:275px !important;bottom:60px;align-items:stretch !important;padding:14px 12px !important}
   body.sb-open aside.sidebar{transform:translateX(0);box-shadow:12px 0 40px rgba(0,0,0,0.85)}
   main{margin-left:0 !important;padding:14px 12px 80px}
   .logo span.brand-name{display:none}
@@ -455,34 +526,83 @@ main{
   .hide-mob{display:none !important}
 }
 
-/* CABECERA DE CATÁLOGO COMPACTA */
+/* CABECERA DE CATÁLOGO CON FILTRO RED (SIN PUNTO ROJO) + PAGINACIÓN NUMÉRICA */
 .catalog-head{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:10px;
+  gap:12px;
   flex-wrap:wrap;
-  margin-bottom:16px;
-  padding-bottom:12px;
+  margin-bottom:18px;
+  padding-bottom:14px;
   border-bottom:1px solid var(--bd);
 }
-.cat-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.cat-tabs{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
 .cat-tab{
-  background:var(--glass);
+  background:var(--card-2);
   color:var(--mu);
   border:1px solid var(--bd);
   border-radius:8px;
-  padding:6px 12px;
+  padding:7px 13px;
   font-size:12.5px;
-  font-weight:600;
+  font-weight:700;
   cursor:pointer;
   box-shadow:none;
 }
 .cat-tab::after{display:none}
-.cat-tab:hover{color:var(--tx);background:var(--hover);transform:none;box-shadow:none}
-.cat-tab.act{background:var(--ac);color:#fff;border-color:var(--ac)}
+.cat-tab:hover{color:var(--tx);background:var(--hover);border-color:rgba(255,255,255,0.22);transform:none;box-shadow:none}
+.cat-tab.act{background:var(--ac);color:#fff;border-color:var(--ac);box-shadow:0 3px 12px rgba(225,29,72,0.35)}
+.cat-tab.red-pill{color:var(--pink);border-color:rgba(225,29,72,0.45);letter-spacing:.5px}
+.cat-tab.red-pill.act{background:var(--ac);color:#fff}
 
-/* CUADROS DE VIDEOS LIMPIOS SIN ICONOS ESTORBANDO */
+/* BARRA NUMÉRICA DE PÁGINAS (ESTILO IMAGEN 5) */
+.num-bar{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  flex-wrap:wrap;
+}
+.num-label{
+  font-size:13px;
+  font-weight:800;
+  color:var(--tx);
+  margin-right:4px;
+}
+.num-btn{
+  min-width:34px;
+  height:34px;
+  padding:0 10px;
+  border-radius:7px;
+  background:#231c1e;
+  border:1px solid rgba(255,255,255,0.1);
+  color:#d6c6ca;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:none;
+  transition:all .15s ease;
+}
+.num-btn::after{display:none}
+.num-btn:hover{background:#33282b;color:#fff;border-color:rgba(225,29,72,0.5);transform:translateY(-1px);box-shadow:none}
+.num-btn.act{
+  background:var(--ac);
+  color:#fff;
+  border-color:var(--ac);
+  box-shadow:0 4px 12px rgba(225,29,72,0.4);
+}
+
+.bottom-pager{
+  margin-top:28px;
+  padding-top:18px;
+  border-top:1px solid var(--bd);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+/* CUADROS DE VIDEOS */
 .yt-grid{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
@@ -491,17 +611,17 @@ main{
 .yt-card{
   background:var(--card);
   border:1px solid var(--bd);
-  border-radius:14px;
+  border-radius:15px;
   overflow:hidden;
   cursor:pointer;
-  transition:transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+  transition:transform .24s cubic-bezier(.2,.8,.2,1), border-color .24s ease, box-shadow .24s ease;
   display:flex;
   flex-direction:column;
 }
 .yt-card:hover{
-  transform:translateY(-5px);
+  transform:translateY(-6px);
   border-color:rgba(225,29,72,0.75);
-  box-shadow:0 16px 32px rgba(0,0,0,0.6), 0 0 20px rgba(225,29,72,0.2);
+  box-shadow:0 18px 36px rgba(0,0,0,0.65), 0 0 22px rgba(225,29,72,0.22);
 }
 .yt-thumb{
   aspect-ratio:16/9;
@@ -517,7 +637,7 @@ main{
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(to top, rgba(8,5,6,0.72) 0%, transparent 50%);
+  background:linear-gradient(to top, rgba(7,5,6,0.78) 0%, transparent 55%);
   pointer-events:none;
 }
 .yt-thumb video{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
@@ -529,46 +649,48 @@ main{
   height:48px;
   border-radius:50%;
   background:rgba(225,29,72,0.92);
-  border:2px solid rgba(255,255,255,0.25);
+  border:2px solid rgba(255,255,255,0.28);
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:17px;
-  box-shadow:0 8px 20px rgba(0,0,0,0.5);
+  font-size:16px;
+  box-shadow:0 8px 22px rgba(0,0,0,0.55);
   transition:transform .2s ease, background .2s ease;
 }
-.yt-card:hover .play-orb{transform:scale(1.14);background:#ff1f52}
+.yt-card:hover .play-orb{transform:scale(1.15);background:#ff1f52}
 
 .badge-red{
   position:absolute;
   top:9px;
   left:9px;
   z-index:3;
-  background:var(--ac);
+  background:linear-gradient(135deg,#e11d48,#9f1239);
   color:#fff;
   font-size:10.5px;
   font-weight:800;
-  padding:3px 8px;
-  border-radius:5px;
-  letter-spacing:.5px;
+  padding:3px 9px;
+  border-radius:6px;
+  letter-spacing:.7px;
+  border:1px solid rgba(255,255,255,0.18);
 }
 .badge-dur{
   position:absolute;
   bottom:8px;
   right:9px;
   z-index:3;
-  background:rgba(0,0,0,0.85);
+  background:rgba(0,0,0,0.86);
   color:#fff;
   font-size:11px;
   font-weight:700;
-  padding:2px 6px;
-  border-radius:5px;
+  padding:2px 7px;
+  border-radius:6px;
+  font-variant-numeric:tabular-nums;
 }
 
-.yt-meta{display:flex;gap:11px;padding:12px 13px 14px;flex:1}
+.yt-meta{display:flex;gap:11px;padding:13px 14px 15px;flex:1}
 .yt-ch-av{
-  width:36px;
-  height:36px;
+  width:38px;
+  height:38px;
   border-radius:50%;
   background:linear-gradient(135deg,#e11d48,#881337);
   color:#fff;
@@ -578,6 +700,7 @@ main{
   align-items:center;
   justify-content:center;
   flex-shrink:0;
+  border:1.5px solid rgba(255,255,255,0.16);
 }
 .yt-info{min-width:0;flex:1}
 .yt-info h4{
@@ -632,15 +755,124 @@ main{
 @keyframes mv{0%{background-position:0 0}50%{background-position:100% 100%}100%{background-position:0 0}}
 .lock{position:absolute;inset:0;background:rgba(8,5,6,.94);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:20px}
 
-/* MODALES */
-.md{position:fixed;inset:0;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:14px;z-index:80}
+/* MODALES REDISEÑADOS */
+.md{position:fixed;inset:0;background:rgba(0,0,0,.84);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:14px;z-index:80}
 .md.on{display:flex}
-.md>div{background:var(--card-solid);border:1px solid var(--bd);border-radius:20px;padding:24px;max-width:460px;width:100%;max-height:92vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,0.85)}
-.md input,.md select,.md textarea{background:var(--glass);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:10px 13px;font:inherit;font-size:16px;width:100%;outline:none}
-.md input:focus,.md select:focus,.md textarea:focus{border-color:var(--ac)}
-.md label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mu)}
-.md label.ck{display:flex;gap:8px;align-items:flex-start;color:var(--tx);font-size:13px;line-height:1.4}
-.md label.ck input{width:auto;margin-top:3px}
+.md>div{
+  background:linear-gradient(180deg, #170f12 0%, #100a0c 100%);
+  border:1px solid rgba(255,255,255,0.13);
+  border-radius:22px;
+  padding:24px;
+  max-width:460px;
+  width:100%;
+  max-height:92vh;
+  overflow:auto;
+  box-shadow:0 28px 70px rgba(0,0,0,0.9);
+}
+.md.wide>div{max-width:600px}
+
+.md input,.md select,.md textarea{
+  background:rgba(255,255,255,0.05);
+  color:var(--tx);
+  border:1px solid var(--bd);
+  border-radius:11px;
+  padding:10px 13px;
+  font:inherit;
+  font-size:14.5px;
+  width:100%;
+  outline:none;
+  transition:border-color .2s, background .2s;
+}
+.md input:focus,.md select:focus,.md textarea:focus{border-color:var(--ac);background:rgba(255,255,255,0.08)}
+.md label{display:block;margin:0 0 5px;font-size:12px;font-weight:700;color:#cbb8bc;text-transform:uppercase;letter-spacing:.4px}
+.md label.ck{display:flex;gap:10px;align-items:flex-start;color:var(--tx);font-size:12.5px;line-height:1.45;text-transform:none;letter-spacing:0;font-weight:500;cursor:pointer}
+.md label.ck input{width:17px;height:17px;margin-top:2px;accent-color:var(--ac);flex-shrink:0}
+
+/* REDISEÑO COMPLETO DEL MODAL SUBIR VIDEO (IMAGEN 3) */
+.up-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding-bottom:14px;
+  margin-bottom:16px;
+  border-bottom:1px solid var(--bd);
+}
+.up-brand{display:flex;align-items:center;gap:12px}
+.up-brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--ac);box-shadow:0 0 16px rgba(225,29,72,0.4)}
+.up-brand h3{margin:0;font-size:18px}
+.up-brand span{font-size:12px;color:var(--mu)}
+
+.drop-zone{
+  position:relative;
+  border:2px dashed rgba(225,29,72,0.5);
+  background:radial-gradient(circle at 50% 50%, rgba(225,29,72,0.12), rgba(255,255,255,0.02));
+  border-radius:16px;
+  padding:22px 16px;
+  text-align:center;
+  cursor:pointer;
+  transition:all .2s ease;
+  margin-bottom:16px;
+}
+.drop-zone:hover{border-color:var(--ac);background:rgba(225,29,72,0.16);transform:translateY(-1px)}
+.drop-zone input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.dz-ico{
+  width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,#e11d48,#9f1239);
+  color:#fff;display:inline-flex;align-items:center;justify-content:center;
+  font-size:20px;margin-bottom:8px;box-shadow:0 6px 18px rgba(225,29,72,0.4);
+}
+.dz-title{display:block;font-size:14px;font-weight:700;color:#fff}
+.dz-sub{display:block;font-size:12px;color:var(--mu);margin-top:3px}
+
+.up-grid{
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:12px;
+  margin-bottom:12px;
+}
+@media (max-width:540px){.up-grid{grid-template-columns:1fr}}
+
+.toggle-box{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  background:rgba(225,29,72,0.1);
+  border:1px solid rgba(225,29,72,0.35);
+  border-radius:12px;
+  padding:11px 14px;
+  margin:12px 0;
+}
+.toggle-box b{font-size:13px;color:#fff;display:block}
+.toggle-box small{font-size:11.5px;color:var(--mu)}
+
+.rules-compact{
+  background:rgba(225,29,72,0.09);
+  border:1px solid rgba(225,29,72,0.38);
+  border-radius:12px;
+  padding:12px 14px;
+  margin:12px 0;
+  font-size:12px;
+  line-height:1.45;
+  color:#e5d8db;
+}
+.rules-compact strong{color:var(--pink)}
+
+.up-direct{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+  background:rgba(255,255,255,0.03);
+  border:1px solid var(--bd);
+  border-radius:12px;
+  padding:10px 12px;
+  margin-top:14px;
+  font-size:12px;
+  color:var(--mu);
+}
 
 .auth-head{text-align:center;margin-bottom:14px}
 .auth-head img{width:70px;height:70px;border-radius:50%;object-fit:cover;border:2.5px solid var(--ac);box-shadow:0 0 22px rgba(225,29,72,0.45);margin-bottom:8px}
@@ -649,24 +881,6 @@ main{
 .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--bd)}
 .social-auth{display:flex;flex-direction:column;gap:9px}
 .social-auth button{width:100%;padding:11px;border-radius:10px;font-size:13.5px}
-
-.contact-card{
-  background:rgba(225,29,72,0.1);
-  border:1px solid rgba(225,29,72,0.35);
-  border-radius:12px;
-  padding:13px;
-  margin:10px 0;
-  font-size:13px;
-}
-.rules-alert{
-  background:rgba(225,29,72,0.14);
-  border:1px solid var(--ac);
-  border-radius:12px;
-  padding:13px;
-  margin:10px 0;
-  font-size:12.5px;
-  line-height:1.45;
-}
 
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .sec{display:flex;flex-wrap:wrap;gap:20px}
@@ -711,13 +925,13 @@ a.l.r{color:var(--pink)}
   <div class="hd-left">
     <button class="icon-btn" onclick="toggleSb()" title="Menú">☰</button>
     <a class="logo" onclick="go('home')">
-      <img src="logo.jpg" alt="Logo Team Lazarus">
+      <span class="logo-ring"><img src="logo.jpg" alt="Logo Team Lazarus"></span>
       <span class="brand-name">𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘</span>
-      <b>RED</b>
+      <span class="red-tag-brand">RED</span>
     </a>
     <div class="hd-badges">
       <span>🇵🇪 Perú</span>
-      <span>🔞 +18</span>
+      <span>+18</span>
     </div>
   </div>
 
@@ -732,22 +946,40 @@ a.l.r{color:var(--pink)}
 </header>
 
 <div class="layout">
-  <!-- BARRA LATERAL CON fondototal.jpg + PROMO NAVIDAD + BOTONES DE CONTACTO -->
+  <!-- BARRA LATERAL CON fondototal.jpg + ICONOS VECTORIALES LIMPIOS -->
   <aside class="sidebar" id="sidebar">
-    <div class="sb-item" id="nav-home" onclick="setCat('Todos');go('home')"><span class="sb-ico">🏠</span><span class="sb-txt">Inicio</span></div>
-    <div class="sb-item" id="nav-red" onclick="setCat('RED');go('home')"><span class="sb-ico">🔴</span><span class="sb-txt">Exclusivo RED</span></div>
-    <div class="sb-item" id="nav-pop" onclick="sort='pop';go('home')"><span class="sb-ico">🔥</span><span class="sb-txt">Más vistos</span></div>
-    <div class="sb-item" id="nav-plans" onclick="go('plans')"><span class="sb-ico">👑</span><span class="sb-txt">Planes VIP</span></div>
+    <div class="sb-item" id="nav-home" onclick="setCat('Todos');go('home')" title="Inicio">
+      <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-10.5z"/></svg></span>
+      <span class="sb-txt">Inicio</span>
+    </div>
+    <div class="sb-item" id="nav-red" onclick="setCat('RED');go('home')" title="Exclusivo RED">
+      <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+      <span class="sb-txt">Exclusivo RED</span>
+    </div>
+    <div class="sb-item" id="nav-pop" onclick="sort='pop';go('home')" title="Más vistos">
+      <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+      <span class="sb-txt">Más vistos</span>
+    </div>
+    <div class="sb-item" id="nav-plans" onclick="go('plans')" title="Planes VIP">
+      <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 18h20M4 15l2-9 6 4 6-4 2 9H4z"/></svg></span>
+      <span class="sb-txt">Planes VIP</span>
+    </div>
 
     <hr class="sb-hr">
     <div class="sb-sec-title">Mi Biblioteca</div>
-    <div class="sb-item" id="nav-acc" onclick="U()?go('acc'):openAuth()"><span class="sb-ico">👤</span><span class="sb-txt">Mi cuenta</span></div>
-    <div class="sb-item" onclick="op('mdU')"><span class="sb-ico">⬆</span><span class="sb-txt">Subir video</span></div>
+    <div class="sb-item" id="nav-acc" onclick="U()?go('acc'):openAuth()" title="Mi cuenta">
+      <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>
+      <span class="sb-txt">Mi cuenta</span>
+    </div>
+    <div class="sb-item" onclick="op('mdU')" title="Subir video">
+      <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 20h16"/></svg></span>
+      <span class="sb-txt">Subir video</span>
+    </div>
 
-    <!-- ESPECIAL DE NAVIDAD + CRONÓMETRO MEJORADO -->
+    <!-- ESPECIAL DE NAVIDAD + CRONÓMETRO -->
     <div class="sb-card" id="sbPromo"></div>
 
-    <!-- COMUNIDAD Y SOPORTE DIRECTO ORGANIZADO AQUÍ -->
+    <!-- COMUNIDAD Y SOPORTE DIRECTO -->
     <div class="sb-card">
       <div class="xmas-tag">✨ Comunidad Oficial</div>
       <h4>Soporte y Contacto Directo</h4>
@@ -774,7 +1006,7 @@ a.l.r{color:var(--pink)}
 <!-- BARRA INFERIOR MÓVIL -->
 <nav class="mob-nav">
   <button id="mb-home" onclick="setCat('Todos');go('home')"><span>🏠</span>Inicio</button>
-  <button id="mb-red" onclick="setCat('RED');go('home')"><span>🔴</span>RED</button>
+  <button id="mb-red" onclick="setCat('RED');go('home')"><span>★</span>RED</button>
   <button onclick="op('mdU')"><span>➕</span>Subir</button>
   <button id="mb-plans" onclick="go('plans')"><span>👑</span>Planes</button>
   <button id="mb-acc" onclick="U()?go('acc'):openAuth()"><span>👤</span>Cuenta</button>
@@ -807,37 +1039,70 @@ a.l.r{color:var(--pink)}
   <div class="row"><button onclick="doAuth()">Continuar</button><button class="g" onclick="swAuth()" id="asw">Crear cuenta</button><button class="g" onclick="cl('mdA')">Cerrar</button></div>
 </div></div>
 
-<!-- MODAL SUBIR VIDEO + CONTACTO Y REGLAS ESTRICTAS -->
-<div class="md" id="mdU"><div>
-  <div class="auth-head">
-    <img src="logo.jpg" alt="Subir video">
-    <h3>Subir o publicar video</h3>
+<!-- MODAL SUBIR VIDEO TOTALMENTE REDISEÑADO (IMAGEN 3) -->
+<div class="md wide" id="mdU"><div>
+  <div class="up-header">
+    <div class="up-brand">
+      <img src="logo.jpg" alt="Subir video">
+      <div>
+        <h3>Publicar en 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</h3>
+        <span>Estudio de carga rápida y verificación +18</span>
+      </div>
+    </div>
+    <button class="icon-btn" onclick="cl('mdU')" title="Cerrar">✕</button>
   </div>
 
-  <div class="contact-card">
-    <b>¿Quieres publicar tus videos en 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED?</b>
-    <span style="color:var(--mu)">Súbelo directamente aquí o coordina con administración:</span>
-    <div class="row" style="margin-top:8px">
-      <a class="btn-link btn-tg" style="flex:1;padding:9px 10px;font-size:12.5px" href="https://t.me/r1_lazarus" target="_blank" rel="noopener">✈️ Telegram</a>
-      <a class="btn-link btn-wa" style="flex:1;padding:9px 10px;font-size:12.5px" href="https://wa.me/51912006214" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <!-- ZONA INTERACTIVA DE ARRASTRAR Y SOLTAR -->
+  <div class="drop-zone" id="dropZone">
+    <input id="uf" type="file" accept="video/*" onchange="onFilePick(this)">
+    <div class="dz-ico">⬆</div>
+    <span class="dz-title" id="dzTitle">Haz clic o arrastra tu video aquí</span>
+    <span class="dz-sub" id="dzSub">Formatos MP4, MOV, WEBM · Resolución recomendada HD/4K</span>
+  </div>
+
+  <div class="up-grid">
+    <div>
+      <label>Título del video</label>
+      <input id="ut" maxlength="90" placeholder="Ej. Sesión exclusiva nocturna...">
+    </div>
+    <div>
+      <label>Etiqueta / Colección</label>
+      <select id="uc"></select>
     </div>
   </div>
 
-  <div class="rules-alert">
-    <b>🚨 REGLAS ESTRICTAS (TOLERANCIA CERO):</b><br>
-    • <b>PROHIBIDO</b> cualquier contenido con menores de edad (CSAM/CSEM).<br>
-    • <b>PROHIBIDO</b> gore, violencia extrema, sangre, maltrato, drogas o delitos.<br>
-    • <b>PROHIBIDO</b> contenido filtrado sin consentimiento.<br>
-    <i>Incumplir conlleva baneo permanente inmediato y reporte legal.</i>
+  <label>Descripción</label>
+  <textarea id="ud" rows="2" placeholder="Describe brevemente el contenido del video..."></textarea>
+
+  <div class="toggle-box">
+    <div>
+      <b>Modo Exclusivo RED</b>
+      <small>Disponible únicamente para miembros con membresía VIP activa</small>
+    </div>
+    <input id="up" type="checkbox" style="width:20px;height:20px;accent-color:var(--ac);cursor:pointer">
   </div>
 
-  <label>Archivo de video</label><input id="uf" type="file" accept="video/*">
-  <label>Título</label><input id="ut" maxlength="90" placeholder="Título del video">
-  <label>Descripción</label><textarea id="ud" rows="2" placeholder="Detalles del video..."></textarea>
-  <label>Categoría</label><select id="uc"></select>
-  <label class="ck"><input id="up" type="checkbox"><span>🔴 Video RED (solo para miembros con plan)</span></label>
-  <label class="ck"><input id="ul" type="checkbox"><span>Acepto las <b>reglas estrictas</b>: confirmo que tengo los derechos del video, todos son mayores de 18 años y <b>no contiene menores ni gore/violencia</b>.</span></label>
-  <div class="row" style="margin-top:14px"><button onclick="doUp()">Publicar video</button><button class="g" onclick="cl('mdU')">Cancelar</button></div>
+  <div class="rules-compact">
+    <strong>Política de Tolerancia Cero:</strong> Prohibido contenido con menores de edad, gore, violencia extrema, delitos o material sin consentimiento. El incumplimiento conlleva baneo inmediato.
+  </div>
+
+  <label class="ck" style="margin-bottom:16px">
+    <input id="ul" type="checkbox">
+    <span>Confirmo que soy mayor de 18 años, poseo los derechos del material y cumplo las <b>normas estrictas</b>.</span>
+  </label>
+
+  <div class="row" style="justify-content:flex-end">
+    <button class="g" onclick="cl('mdU')">Cancelar</button>
+    <button class="btn-pulse" onclick="doUp()">Publicar video ahora</button>
+  </div>
+
+  <div class="up-direct">
+    <span>¿Prefieres enviar tu video por privado a administración?</span>
+    <div class="row">
+      <a class="btn-link btn-tg" style="padding:6px 11px;font-size:12px" href="https://t.me/r1_lazarus" target="_blank" rel="noopener">✈️ Telegram</a>
+      <a class="btn-link btn-wa" style="padding:6px 11px;font-size:12px" href="https://wa.me/51912006214" target="_blank" rel="noopener">💬 WhatsApp</a>
+    </div>
+  </div>
 </div></div>
 
 <!-- MODAL NORMAS ESTRICTAS -->
@@ -846,9 +1111,9 @@ a.l.r{color:var(--pink)}
     <img src="logo.jpg" alt="Normas">
     <h3>Normas y Políticas Estrictas</h3>
   </div>
-  <p><b>🔞 Acceso exclusivo +18:</b> Queda estrictamente prohibido el registro, navegación o visualización a menores de 18 años.</p>
-  <div class="rules-alert">
-    <b>Contenido absolutamente prohibido (Tolerancia Cero):</b>
+  <p><b>Acceso exclusivo +18:</b> Queda estrictamente prohibido el registro, navegación o visualización a menores de 18 años.</p>
+  <div class="rules-compact">
+    <strong>Contenido absolutamente prohibido (Tolerancia Cero):</strong>
     <ul style="margin:6px 0 0;padding-left:18px">
       <li><b>Menores de edad:</b> Cualquier material que involucre menores en desnudez, actos sexuales o situaciones de riesgo.</li>
       <li><b>Gore y violencia:</b> Sangre explícita, mutilaciones, asesinatos, suicidio, peleas brutales o maltrato animal/humano.</li>
@@ -880,6 +1145,13 @@ function toast(msg){
   const b=$('toasts'),t=document.createElement('div');
   t.className='toast';t.textContent=msg;b.appendChild(t);
   setTimeout(()=>t.remove(),3000);
+}
+
+function onFilePick(inp){
+  const f=inp.files&&inp.files[0];
+  if(!f)return;
+  $('dzTitle').textContent='✔ '+f.name;
+  $('dzSub').textContent=(f.size/(1024*1024)).toFixed(1)+' MB · Listo para publicar';
 }
 
 // ====== VERIFICACIÓN DE MAYORÍA DE EDAD ======
@@ -917,7 +1189,7 @@ const PLANS=[
   {id:'t',n:'120 días',d:120,p:90},
   {id:'v',n:'VIP Permanente',d:0,p:200}
 ];
-const CATS=['Todos','RED','Navidad','Música','Educación','Juegos','Cocina','Viajes'];
+const UP_TAGS=['Exclusivo RED','Estreno VIP','Tendencia','Colección Privada'];
 const COL=['#e11d48,#2a0610','#881337,#16070c','#be123c,#1a080d','#9f1239,#0f0608','#e11d48,#4c0519'];
 
 let vids=[
@@ -936,7 +1208,7 @@ let vids=[
 let db={users:{},cur:null,s:{},banned:{}};
 try{const r=JSON.parse(localStorage.getItem('tl')||'');if(r&&r.users)db=r}catch(e){}
 db.s=db.s||{};db.banned=db.banned||{};
-let view='home',curV=null,mode='login',cat='Todos',sort='rec',seen={},repId=null;
+let view='home',curV=null,mode='login',cat='Todos',sort='rec',pageNum=1,seen={},repId=null;
 
 const save=()=>{try{localStorage.setItem('tl',JSON.stringify(sb?{...db,users:{},cur:null}:db))}catch(e){}syncU()};
 function syncU(){const u=U();if(!sb||!u||!u.id)return;sb.from('profiles').update({name:u.name,data:{liked:u.liked||[],saved:u.saved||[],subs:u.subs||[],hist:u.hist||[]}}).eq('id',u.id).then(()=>{})}
@@ -1015,7 +1287,7 @@ function head(){
   }
 
   const planBadge=active(u)
-    ? `<span class="tag vip" onclick="go('acc')" style="cursor:pointer">⏱ ${left(u)}</span>`
+    ? `<div class="vip-timer-pill" onclick="go('acc')" title="Ver estado VIP"><span class="vip-dot"></span><span>${left(u)}</span></div>`
     : `<button class="btn-pulse" onclick="go('plans')">PREMIUM</button>`;
 
   a.innerHTML=`
@@ -1027,12 +1299,12 @@ function head(){
   `;
 }
 
-/* TARJETA DE VIDEO LIMPIA SIN LOS 3 ICONOS FLOTANTES */
+/* TARJETA DE VIDEO SIN PUNTO ROJO */
 const card=v=>{
   return `<div class="yt-card" onclick="go('watch',${v.id})" onmouseenter="this.querySelector('video')?.play()" onmouseleave="const vid=this.querySelector('video');if(vid){vid.pause();vid.currentTime=0}">
     <div class="yt-thumb" style="background:linear-gradient(135deg,${v.col})">
       ${v.src?`<video src="${v.src}" muted loop playsinline></video>`:`<div class="play-orb">▶</div>`}
-      ${v.red?'<span class="badge-red">🔴 RED</span>':''}
+      ${v.red?'<span class="badge-red">RED</span>':''}
       <span class="badge-dur">${v.dur||'10:00'}</span>
     </div>
     <div class="yt-meta">
@@ -1045,7 +1317,8 @@ const card=v=>{
   </div>`;
 };
 
-function setCat(c){cat=c;render()}
+function setCat(c){cat=c;pageNum=1;render()}
+function setPage(n){pageNum=n;render();scrollTo({top:0,behavior:'smooth'})}
 
 function render(){
   head();const m=$('m'),u=U();
@@ -1054,28 +1327,48 @@ function render(){
     let l=vids.filter(v=>!S(v.id).hid&&(v.t+v.o+v.c).toLowerCase().includes(q)&&(cat==='Todos'||(cat==='RED'?v.red:v.c===cat)));
     if(sort==='pop')l=[...l].sort((a,b)=>S(b.id).v-S(a.id).v);
 
+    // Rotación visual suave según página numérica elegida
+    if(pageNum>1&&l.length>1){
+      const shift=(pageNum-1)%l.length;
+      l=[...l.slice(shift),...l.slice(0,shift)];
+    }
+
+    const nums=[1,2,3,4,5,6,7,8,9,10];
+    const numButtons=nums.map(n=>`<button class="num-btn ${pageNum===n?'act':''}" onclick="setPage(${n})">${n}</button>`).join('');
+
     m.innerHTML=`
-    <!-- CABECERA DE CATÁLOGO COMPACTA -->
+    <!-- CABECERA DE CATÁLOGO: TODOS + RED (SIN PUNTO ROJO) + NÚMEROS -->
     <div class="catalog-head">
       <div class="cat-tabs">
-        ${CATS.map(x=>`<button class="cat-tab ${cat===x?'act':''}" onclick="setCat('${x}')">${x==='RED'?'🔴 RED':x}</button>`).join('')}
+        <button class="cat-tab ${cat==='Todos'&&sort==='rec'?'act':''}" onclick="sort='rec';setCat('Todos')">Todos</button>
+        <button class="cat-tab red-pill ${cat==='RED'?'act':''}" onclick="setCat('RED')">RED</button>
+        <button class="cat-tab ${sort==='pop'?'act':''}" onclick="sort=sort==='rec'?'pop':'rec';render()">${sort==='pop'?'Más vistos':'Nuevas'}</button>
       </div>
-      <button class="cat-tab" onclick="sort=sort==='rec'?'pop':'rec';render()">Orden: <b>${sort==='rec'?'Recientes':'Más vistos'}</b></button>
+
+      <div class="num-bar">
+        <span class="num-label">Páginas</span>
+        ${numButtons}
+      </div>
     </div>
 
     <!-- GRILLA DE VIDEOS -->
-    <div class="yt-grid">${l.map(card).join('')||'<p style="color:var(--mu)">No se encontraron videos.</p>'}</div>`;
+    <div class="yt-grid">${l.map(card).join('')||'<p style="color:var(--mu)">No se encontraron videos.</p>'}</div>
+
+    <!-- PAGINACIÓN NUMÉRICA INFERIOR (ESTILO IMAGEN 5) -->
+    <div class="bottom-pager">
+      <span class="num-label">Nuevas</span>
+      ${numButtons}
+    </div>`;
   }
   else if(view==='watch'){
     const v=vids.find(x=>x.id===curV),r=canWatch(v),s=S(v.id);let lock='';
     if(s.hid)lock='<h3>⚠ Video en revisión</h3><p>Fue reportado y está oculto hasta que se revise.</p>';
     else if(r==='login')lock='<h3>Inicia sesión para ver</h3><p style="color:var(--mu)">Inicia sesión con Google, Telegram o tu correo.</p><button onclick="openAuth()">Iniciar sesión</button>';
-    else if(r==='red')lock='<h2>🔴 Contenido RED</h2><p style="color:var(--mu)">Este video es exclusivo para miembros con plan activo.</p><button onclick="go(\'plans\')">Desbloquear con PREMIUM</button>';
+    else if(r==='red')lock='<h2>Contenido RED</h2><p style="color:var(--mu)">Este video es exclusivo para miembros con plan activo.</p><button onclick="go(\'plans\')">Desbloquear con PREMIUM</button>';
     const ok=r==='ok'&&!s.hid;
     if(ok&&!seen[v.id]){seen[v.id]=1;s.v++;if(u){u.hist=[v.id,...(u.hist||[]).filter(x=>x!==v.id)].slice(0,30)}save()}
     const liked=u&&(u.liked||[]).includes(v.id),saved=u&&(u.saved||[]).includes(v.id),sub=u&&(u.subs||[]).includes(v.o);
     m.innerHTML=`
-    <!-- BOTÓN PARA REGRESAR A LA PANTALLA PRINCIPAL -->
     <div class="watch-topbar">
       <button class="btn-back" onclick="go('home')">← Volver a la pantalla principal</button>
       <span style="font-size:12px;color:var(--mu)">Inicio / ${esc(v.c)}</span>
@@ -1083,7 +1376,7 @@ function render(){
 
     <div class="sec"><div>
       <div class="player" id="pl">${ok?(v.src?`<video src="${v.src}" controls autoplay></video>`:`<div class="demo" style="background-image:linear-gradient(120deg,${v.col},#000)">▶ ${esc(v.t)}</div>`):`<div class="lock">${lock}</div>`}</div>
-      <h2 style="margin:14px 0 10px;font-size:20px">${esc(v.t)} ${v.red?'<span class="tag bad">🔴 RED</span>':''}</h2>
+      <h2 style="margin:14px 0 10px;font-size:20px">${esc(v.t)} ${v.red?'<span class="tag bad">RED</span>':''}</h2>
       <div class="row">
         <div class="av">${esc(v.o[0])}</div><b>${esc(v.o)}</b>
         <button class="${sub?'g':''}" onclick="subs('${esc(v.o)}')">${sub?'Suscrito ✓':'Suscribirse'}</button>
@@ -1099,7 +1392,7 @@ function render(){
         ${s.cm.map((c,i)=>`<div class="cm"><div class="av">${esc(c.u[0])}</div><div><b>${esc(c.u)}</b><br>${esc(c.t)}<br><a class="l" onclick="likeC(${v.id},${i})">👍 ${c.l||0}</a>${u&&u.name===c.u?` <a class="l r" onclick="delC(${v.id},${i})">Eliminar</a>`:''}</div></div>`).join('')||'<p style="color:var(--mu)">Sé el primero en comentar.</p>'}
       </div>
     </div>
-    <div><b>A continuación</b><br><br>${vids.filter(x=>x.id!==v.id&&!S(x.id).hid).slice(0,7).map(x=>`<div class="rel" onclick="go('watch',${x.id})"><div class="yt-thumb" style="background:linear-gradient(135deg,${x.col})">${x.red?'🔴':'▶'}<span class="badge-dur">${x.dur||'10:00'}</span></div><div><h5>${esc(x.t)}</h5><p>${esc(x.o)}</p><p>${S(x.id).v} vistas</p></div></div>`).join('')}</div></div>`
+    <div><b>A continuación</b><br><br>${vids.filter(x=>x.id!==v.id&&!S(x.id).hid).slice(0,7).map(x=>`<div class="rel" onclick="go('watch',${x.id})"><div class="yt-thumb" style="background:linear-gradient(135deg,${x.col})">${x.red?'RED':'▶'}<span class="badge-dur">${x.dur||'10:00'}</span></div><div><h5>${esc(x.t)}</h5><p>${esc(x.o)}</p><p>${S(x.id).v} vistas</p></div></div>`).join('')}</div></div>`
   }
   else if(view==='admin'){
     if(!u||!u.admin){go('home');return}
@@ -1255,7 +1548,10 @@ function doUp(){
   if(!f||!t){alert('Elige un video y escribe un título.');return}
   if(!$('ul').checked){alert('Debes aceptar las reglas estrictas (cero menores de edad, cero gore/violencia).');return}
   vids.unshift({id:Date.now(),t,c:$('uc').value,o:u.name,owner:u.email,red:$('up').checked?1:0,dur:'Nuevo',col:COL[0],d:$('ud').value||'Sin descripción.',src:URL.createObjectURL(f)});
-  $('ul').checked=false;cl('mdU');go('home');toast('✔ Video publicado correctamente')
+  $('ul').checked=false;
+  $('dzTitle').textContent='Haz clic o arrastra tu video aquí';
+  $('dzSub').textContent='Formatos MP4, MOV, WEBM · Resolución recomendada HD/4K';
+  cl('mdU');go('home');toast('✔ Video publicado correctamente')
 }
 
 /* AMBIENTACIÓN NAVIDEÑA SUAVE AUTOMÁTICA */
@@ -1264,7 +1560,7 @@ for(let i=0;i<16;i++){
   s.style.cssText=`left:${Math.random()*100}vw;font-size:${9+Math.random()*10}px;opacity:${.25+Math.random()*.35};animation-duration:${9+Math.random()*11}s;animation-delay:-${Math.random()*14}s`;
   document.body.appendChild(s)
 }
-$('uc').innerHTML=CATS.slice(2).map(c=>`<option>${c}</option>`).join('');
+$('uc').innerHTML=UP_TAGS.map(c=>`<option>${c}</option>`).join('');
 syncAuthUI();
 
 setInterval(()=>{
