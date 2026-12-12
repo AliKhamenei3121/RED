@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</title>
-<link rel="icon" type="image/jpeg" href="logoparapestañas.jpg">
-<link rel="shortcut icon" type="image/jpeg" href="logoparapestañas.jpg">
-<link rel="apple-touch-icon" href="logoparapestañas.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%23e2e8f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='3' y='3' width='58' height='58' rx='15' fill='url(%23g)' stroke='%23e11d48' stroke-width='4'/%3E%3Cpath d='M18 16L32 30L46 16L51 21L37 35L51 49L46 54L32 40L18 54L13 49L27 35L13 21Z' fill='%23050505'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="logo.jpg">
 <meta name="description" content="Team Lazarus RED: plataforma exclusiva para mayores de 18 años, comunidad oficial, planes VIP y contenido RED.">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +14,7 @@
 :root{
   box-sizing:border-box;
   --bg:#070506;
-  --bg-sec:rgba(12, 8, 10, 0.96);
+  --bg-sec:rgba(11, 7, 9, 0.94);
   --card:#120c0e;
   --card-2:#191114;
   --hover:rgba(255,255,255,0.07);
@@ -30,8 +29,8 @@
   --ok:#10b981;
   --tg:#24A1DE;
   --wa:#25D366;
-  --sb-w:272px;
-  --hd-h:64px;
+  --sb-w:282px;
+  --hd-h:66px;
 }
 :root[data-theme="light"]{
   --bg:#f4f0f1;
@@ -67,7 +66,7 @@ body{
 }
 .toast{
   background:rgba(18,12,14,0.97);
-  border:1px solid rgba(225,29,72,0.6);
+  border:1px solid rgba(225,29,72,0.65);
   color:#fff;
   padding:11px 16px;
   border-radius:12px;
@@ -126,7 +125,7 @@ body{
 .age-btns{display:flex;flex-direction:column;gap:10px}
 .age-btns button{width:100%;padding:12px;font-size:14px;border-radius:11px}
 
-/* BARRA SUPERIOR */
+/* ================= BARRA SUPERIOR MEJORADA (IMAGEN 6) ================= */
 header{
   position:fixed;
   top:0;
@@ -137,20 +136,28 @@ header{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:12px;
-  padding:0 16px;
-  background:var(--bg-sec);
-  backdrop-filter:blur(20px);
-  border-bottom:1px solid var(--bd);
+  gap:14px;
+  padding:0 18px;
+  background:linear-gradient(180deg, rgba(16,10,12,0.97) 0%, rgba(10,6,8,0.94) 100%);
+  backdrop-filter:blur(22px);
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  box-shadow:0 8px 30px rgba(0,0,0,0.55);
+}
+header::after{
+  content:"";
+  position:absolute;
+  bottom:-1px;left:0;right:0;height:1px;
+  background:linear-gradient(90deg, transparent 5%, rgba(225,29,72,0.55) 50%, transparent 95%);
+  pointer-events:none;
 }
 .hd-left{display:flex;align-items:center;gap:12px;flex-shrink:0}
 .icon-btn{
   width:38px;
   height:38px;
-  border-radius:10px;
-  background:var(--glass);
+  border-radius:11px;
+  background:rgba(255,255,255,0.05);
   color:var(--tx);
-  border:1px solid var(--bd);
+  border:1px solid rgba(255,255,255,0.1);
   box-shadow:none;
   display:flex;
   align-items:center;
@@ -160,7 +167,7 @@ header{
   cursor:pointer;
   transition:.18s;
 }
-.icon-btn:hover{background:var(--hover);border-color:rgba(225,29,72,0.45);transform:none;box-shadow:none}
+.icon-btn:hover{background:rgba(225,29,72,0.16);border-color:rgba(225,29,72,0.5);transform:none;box-shadow:none}
 
 .logo{
   display:flex;
@@ -169,7 +176,7 @@ header{
   cursor:pointer;
   text-decoration:none;
   color:var(--tx);
-  font-size:18px;
+  font-size:18.5px;
   font-weight:800;
   white-space:nowrap;
   transition:transform .2s ease;
@@ -182,7 +189,7 @@ header{
   border-radius:50%;
   padding:2px;
   background:linear-gradient(135deg,#ff2e5b,#9f1239,#f59e0b);
-  box-shadow:0 0 14px rgba(225,29,72,0.45);
+  box-shadow:0 0 16px rgba(225,29,72,0.5);
   flex-shrink:0;
 }
 .logo-ring img{
@@ -194,30 +201,30 @@ header{
   background:#000;
 }
 .red-tag-brand{
-  background:linear-gradient(135deg,#e11d48,#9f1239);
+  background:linear-gradient(135deg,#e11d48,#881337);
   color:#fff;
-  padding:3px 8px;
+  padding:3px 9px;
   border-radius:6px;
   font-size:11px;
   font-weight:800;
-  letter-spacing:.7px;
-  border:1px solid rgba(255,255,255,0.18);
-  box-shadow:0 2px 10px rgba(225,29,72,0.4);
+  letter-spacing:.8px;
+  border:1px solid rgba(255,255,255,0.22);
+  box-shadow:0 0 14px rgba(225,29,72,0.45);
 }
 
 .hd-badges{
   display:flex;
   align-items:center;
-  gap:8px;
-  font-size:11.5px;
-  color:var(--mu);
+  gap:6px;
+  font-size:11px;
+  color:#d6c6ca;
   font-weight:700;
   padding-left:10px;
-  border-left:1px solid var(--bd);
+  border-left:1px solid rgba(255,255,255,0.1);
 }
 .hd-badges span{
-  background:var(--glass);
-  border:1px solid var(--bd);
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.09);
   padding:4px 8px;
   border-radius:7px;
   display:inline-flex;
@@ -226,70 +233,123 @@ header{
   white-space:nowrap;
 }
 
-/* BUSCADOR */
-.hd-center{flex:1;max-width:470px;display:flex;align-items:center}
+/* BUSCADOR DARK GLASS INTEGRADO */
+.hd-center{flex:1;max-width:460px;display:flex;align-items:center}
 .search-wrap{
   display:flex;
+  align-items:center;
   width:100%;
-  background:#ffffff;
-  border:2px solid transparent;
-  border-radius:10px;
+  background:rgba(255,255,255,0.055);
+  border:1px solid rgba(255,255,255,0.12);
+  border-radius:12px;
   overflow:hidden;
-  transition:border-color .2s, box-shadow .2s;
-  box-shadow:0 2px 10px rgba(0,0,0,0.25);
+  transition:border-color .2s, box-shadow .2s, background .2s;
 }
-:root[data-theme="light"] .search-wrap{border-color:#d4d0d1}
-.search-wrap:focus-within{border-color:var(--ac);box-shadow:0 0 0 3px rgba(225,29,72,0.28)}
+:root[data-theme="light"] .search-wrap{background:#f1f5f9;border-color:#cbd5e1}
+.search-wrap:focus-within{
+  background:rgba(255,255,255,0.085);
+  border-color:var(--ac);
+  box-shadow:0 0 0 3px rgba(225,29,72,0.22);
+}
 .search-wrap input{
   flex:1;
   border:0;
   background:transparent;
-  color:#111111;
-  padding:8px 14px;
+  color:var(--tx);
+  padding:9px 14px;
   font:inherit;
-  font-size:14px;
+  font-size:13.5px;
   font-weight:500;
   outline:none;
   min-width:0;
 }
-.search-wrap input::placeholder{color:#6b7280}
+.search-wrap input::placeholder{color:var(--mu)}
 .search-wrap button{
-  border-radius:0;
-  background:#f1f5f9;
-  color:#111111;
-  border-left:1px solid #e2e8f0;
-  padding:0 15px;
+  border-radius:8px;
+  margin:3px;
+  background:rgba(225,29,72,0.18);
+  color:var(--pink);
+  border:1px solid rgba(225,29,72,0.35);
+  padding:6px 12px;
   box-shadow:none;
-  font-size:15px;
+  font-size:13px;
 }
 .search-wrap button::after{display:none}
-.search-wrap button:hover{background:#e2e8f0;transform:none;box-shadow:none}
+.search-wrap button:hover{background:var(--ac);color:#fff;transform:none;box-shadow:none}
 
-.hd-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.hd-right{display:flex;align-items:center;gap:9px;flex-shrink:0}
 
-/* CRONÓMETRO VIP DE CABECERA MEJORADO (COHERENTE CON EL TEMA) */
-.vip-timer-pill{
+/* ================= CRONÓMETRO VIP PREMIUM (IMAGEN 3) ================= */
+.vip-chrono{
   display:inline-flex;
   align-items:center;
-  gap:7px;
-  background:linear-gradient(135deg, rgba(225,29,72,0.18), rgba(245,158,11,0.12));
-  border:1px solid rgba(225,29,72,0.55);
-  color:#fff;
-  padding:6px 12px;
-  border-radius:10px;
-  font-size:12px;
-  font-weight:800;
-  font-variant-numeric:tabular-nums;
+  gap:9px;
+  background:linear-gradient(135deg, rgba(24,12,16,0.95), rgba(38,14,22,0.95));
+  border:1px solid rgba(245,158,11,0.45);
+  padding:5px 11px;
+  border-radius:12px;
   cursor:pointer;
-  box-shadow:0 0 16px rgba(225,29,72,0.2);
-  transition:transform .15s, border-color .2s;
+  box-shadow:0 4px 18px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.08);
+  transition:transform .18s, border-color .2s, box-shadow .2s;
   white-space:nowrap;
 }
-.vip-timer-pill:hover{transform:translateY(-1px);border-color:var(--gold)}
-.vip-dot{
-  width:7px;height:7px;border-radius:50%;
-  background:var(--gold);
-  box-shadow:0 0 8px var(--gold);
+.vip-chrono:hover{
+  transform:translateY(-1px);
+  border-color:var(--gold);
+  box-shadow:0 6px 22px rgba(245,158,11,0.25);
+}
+.vip-crown-ico{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,#f59e0b,#b45309);
+  color:#fff;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 12px rgba(245,158,11,0.45);
+}
+.vip-chrono-info{display:flex;flex-direction:column;line-height:1.15}
+.vip-chrono-lbl{
+  font-size:9px;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.8px;
+  color:#fbbf24;
+}
+.vip-chrono-digits{
+  display:flex;
+  align-items:center;
+  gap:3px;
+  font-size:12px;
+  font-weight:800;
+  color:#fff;
+  font-variant-numeric:tabular-nums;
+}
+.vip-chrono-digits span{
+  background:rgba(255,255,255,0.08);
+  padding:1px 5px;
+  border-radius:4px;
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+/* CHIP DE USUARIO EN CABECERA */
+.user-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.12);
+  color:var(--tx);
+  padding:5px 12px 5px 6px;
+  border-radius:11px;
+  font-size:13px;
+  font-weight:700;
+  box-shadow:none;
+}
+.user-chip::after{display:none}
+.user-chip:hover{background:rgba(255,255,255,0.11);border-color:rgba(225,29,72,0.45);transform:translateY(-1px);box-shadow:none}
+.user-chip-av{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,#e11d48,#881337);
+  color:#fff;font-size:12px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
 }
 
 /* BOTONES ANIMADOS */
@@ -299,7 +359,7 @@ button,.btn-link{
   background:linear-gradient(135deg,#e11d48,#be123c);
   color:#fff;
   border:0;
-  border-radius:10px;
+  border-radius:11px;
   padding:9px 15px;
   font:inherit;
   font-size:13px;
@@ -352,11 +412,12 @@ button.gr{background:linear-gradient(135deg,#10b981,#047857);box-shadow:0 4px 14
 .tag{font-size:11.5px;padding:5px 10px;border-radius:8px;background:var(--glass);border:1px solid var(--bd);font-weight:700;white-space:nowrap}
 .tag.vip{background:rgba(16,185,129,0.16);border-color:var(--ok);color:#34d399}
 .tag.bad{background:rgba(225,29,72,0.16);border-color:var(--ac);color:var(--pink)}
+.tag.warn{background:rgba(245,158,11,0.16);border-color:var(--gold);color:#fbbf24}
 
 /* LAYOUT PRINCIPAL */
 .layout{display:flex;padding-top:var(--hd-h);min-height:100vh}
 
-/* BARRA LATERAL CON fondototal.jpg + ESTADO COLAPSADO CORREGIDO */
+/* BARRA LATERAL CON fondototal.jpg */
 aside.sidebar{
   position:fixed;
   top:var(--hd-h);
@@ -364,7 +425,7 @@ aside.sidebar{
   bottom:0;
   width:var(--sb-w);
   background-color:#0b0708;
-  background-image:linear-gradient(180deg, rgba(10,6,7,0.82) 0%, rgba(12,7,9,0.88) 50%, rgba(8,5,6,0.95) 100%), url('fondototal.jpg');
+  background-image:linear-gradient(180deg, rgba(10,6,7,0.82) 0%, rgba(12,7,9,0.88) 50%, rgba(8,5,6,0.96) 100%), url('fondototal.jpg');
   background-size:cover;
   background-position:center;
   border-right:1px solid rgba(225,29,72,0.26);
@@ -379,13 +440,12 @@ aside.sidebar{
 aside.sidebar::-webkit-scrollbar{width:4px}
 aside.sidebar::-webkit-scrollbar-thumb{background:rgba(225,29,72,0.4);border-radius:99px}
 
-/* COLAPSADO LIMPIO SIN BORDES CORTADOS */
 body.sb-collapsed aside.sidebar{width:68px;padding:14px 10px;align-items:center}
 body.sb-collapsed main{margin-left:68px}
 body.sb-collapsed .sb-txt,
 body.sb-collapsed .sb-sec-title,
 body.sb-collapsed .sb-foot,
-body.sb-collapsed .sb-card{display:none}
+body.sb-collapsed .sb-widget{display:none}
 body.sb-collapsed .sb-hr{width:32px;margin:8px auto}
 body.sb-collapsed .sb-item{
   width:44px;
@@ -425,16 +485,31 @@ body.sb-collapsed .sb-item:hover{transform:scale(1.06)}
 .sb-hr{border:0;border-top:1px solid rgba(255,255,255,0.12);margin:8px 4px}
 .sb-sec-title{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.9px;color:#cbb8bc;padding:4px 10px}
 
-/* TARJETA NAVIDEÑA Y CRONÓMETRO EN BARRA LATERAL */
-.sb-card{
-  background:linear-gradient(155deg, rgba(28,11,16,0.92), rgba(14,8,10,0.94)), url('barra.jpg') center/cover;
-  border:1px solid rgba(225,29,72,0.45);
-  border-radius:14px;
-  padding:13px;
-  margin:4px 0;
-  box-shadow:0 8px 20px rgba(0,0,0,0.45);
+/* ================= WIDGETS LATERALES REDISEÑADOS (IMAGEN 1) ================= */
+.sb-widget{
+  position:relative;
+  background:linear-gradient(160deg, rgba(26,12,17,0.92) 0%, rgba(12,7,9,0.96) 100%), url('barra.jpg') center/cover;
+  border:1px solid rgba(225,29,72,0.4);
+  border-radius:16px;
+  padding:14px;
+  margin:5px 0;
+  box-shadow:0 12px 28px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.1);
+  overflow:hidden;
 }
-.xmas-tag{
+.sb-widget::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg, var(--ac), var(--gold), var(--ac));
+}
+.w-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+  margin-bottom:8px;
+}
+.w-badge{
   display:inline-flex;
   align-items:center;
   gap:5px;
@@ -443,36 +518,63 @@ body.sb-collapsed .sb-item:hover{transform:scale(1.06)}
   text-transform:uppercase;
   letter-spacing:.7px;
   color:#fde68a;
-  background:rgba(225,29,72,0.28);
-  border:1px solid rgba(245,158,11,0.4);
-  padding:3px 8px;
+  background:rgba(245,158,11,0.16);
+  border:1px solid rgba(245,158,11,0.38);
+  padding:3px 9px;
   border-radius:99px;
-  margin-bottom:7px;
 }
-.sb-card h4{margin:0 0 4px;font-size:13.5px;color:#fff;line-height:1.3}
-.sb-card p{margin:0 0 10px;font-size:11.5px;color:#d6c6ca;line-height:1.4}
+.w-pct{
+  font-size:11px;
+  font-weight:800;
+  color:#34d399;
+  background:rgba(16,185,129,0.14);
+  border:1px solid rgba(16,185,129,0.35);
+  padding:2px 7px;
+  border-radius:6px;
+}
+.sb-widget h4{margin:0 0 4px;font-size:14px;font-weight:800;color:#fff;letter-spacing:-.2px}
+.sb-widget p{margin:0 0 11px;font-size:11.5px;color:#cbb8bc;line-height:1.42}
 
-.cd-grid{
+/* CONTADOR COMPACTO GLASS EN UNA SOLA CÁPSULA */
+.cd-capsule{
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:6px;
-  margin-bottom:10px;
+  background:rgba(6,4,5,0.82);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:11px;
+  padding:7px 4px;
+  margin-bottom:11px;
 }
-.cd-unit{
-  background:rgba(10,5,7,0.82);
-  border:1px solid rgba(225,29,72,0.45);
-  border-radius:9px;
-  padding:6px 4px;
+.cd-cell{
   text-align:center;
+  position:relative;
   font-variant-numeric:tabular-nums;
 }
-.cd-unit b{display:block;font-size:14px;font-weight:800;color:#fff;line-height:1.1}
-.cd-unit span{font-size:9.5px;text-transform:uppercase;color:var(--pink);font-weight:700;letter-spacing:.5px}
+.cd-cell:not(:last-child)::after{
+  content:"";
+  position:absolute;
+  right:0;top:15%;bottom:15%;width:1px;
+  background:rgba(255,255,255,0.1);
+}
+.cd-cell b{display:block;font-size:15px;font-weight:800;color:#fff;line-height:1.1}
+.cd-cell span{font-size:9px;text-transform:uppercase;color:var(--pink);font-weight:800;letter-spacing:.6px}
 
-.prog-row{display:flex;justify-content:space-between;font-size:11px;color:#e5d8db;margin-bottom:5px}
-.sb-card .btn-link, .sb-card button{width:100%;padding:8px 10px;font-size:12px;border-radius:9px}
+.prog-meta{display:flex;justify-content:space-between;font-size:11px;color:#e5d8db;margin-bottom:5px}
 
-.sb-contact-stack{display:flex;flex-direction:column;gap:7px;margin-top:6px}
+/* CUADRÍCULA DE BOTONES DE COMUNIDAD Y SOPORTE */
+.action-grid-2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:7px;
+  margin-bottom:8px;
+}
+.action-grid-2 .btn-link{
+  padding:8px 8px;
+  font-size:11.5px;
+  border-radius:10px;
+}
+.sb-widget .full-cta{width:100%;padding:9px 12px;font-size:12.5px;border-radius:10px}
+
 .sb-foot{margin-top:auto;font-size:11px;color:#b8a6aa;padding:10px 6px 2px;line-height:1.45;border-top:1px solid rgba(255,255,255,0.1)}
 .sb-foot a{color:var(--pink);cursor:pointer;text-decoration:none;font-weight:700}
 
@@ -518,7 +620,7 @@ main{
 
 @media (max-width:960px){.hd-badges{display:none}}
 @media (max-width:900px){
-  aside.sidebar{transform:translateX(-100%);width:275px !important;bottom:60px;align-items:stretch !important;padding:14px 12px !important}
+  aside.sidebar{transform:translateX(-100%);width:282px !important;bottom:60px;align-items:stretch !important;padding:14px 12px !important}
   body.sb-open aside.sidebar{transform:translateX(0);box-shadow:12px 0 40px rgba(0,0,0,0.85)}
   main{margin-left:0 !important;padding:14px 12px 80px}
   .logo span.brand-name{display:none}
@@ -526,7 +628,7 @@ main{
   .hide-mob{display:none !important}
 }
 
-/* CABECERA DE CATÁLOGO CON FILTRO RED (SIN PUNTO ROJO) + PAGINACIÓN NUMÉRICA */
+/* CABECERA DE CATÁLOGO LIMPIA (SIN PAGINACIÓN NUMÉRICA) */
 .catalog-head{
   display:flex;
   align-items:center;
@@ -537,13 +639,13 @@ main{
   padding-bottom:14px;
   border-bottom:1px solid var(--bd);
 }
-.cat-tabs{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.cat-tabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .cat-tab{
   background:var(--card-2);
   color:var(--mu);
   border:1px solid var(--bd);
-  border-radius:8px;
-  padding:7px 13px;
+  border-radius:9px;
+  padding:7px 14px;
   font-size:12.5px;
   font-weight:700;
   cursor:pointer;
@@ -552,55 +654,8 @@ main{
 .cat-tab::after{display:none}
 .cat-tab:hover{color:var(--tx);background:var(--hover);border-color:rgba(255,255,255,0.22);transform:none;box-shadow:none}
 .cat-tab.act{background:var(--ac);color:#fff;border-color:var(--ac);box-shadow:0 3px 12px rgba(225,29,72,0.35)}
-.cat-tab.red-pill{color:var(--pink);border-color:rgba(225,29,72,0.45);letter-spacing:.5px}
+.cat-tab.red-pill{color:var(--pink);border-color:rgba(225,29,72,0.45);letter-spacing:.6px}
 .cat-tab.red-pill.act{background:var(--ac);color:#fff}
-
-/* BARRA NUMÉRICA DE PÁGINAS (ESTILO IMAGEN 5) */
-.num-bar{
-  display:flex;
-  align-items:center;
-  gap:6px;
-  flex-wrap:wrap;
-}
-.num-label{
-  font-size:13px;
-  font-weight:800;
-  color:var(--tx);
-  margin-right:4px;
-}
-.num-btn{
-  min-width:34px;
-  height:34px;
-  padding:0 10px;
-  border-radius:7px;
-  background:#231c1e;
-  border:1px solid rgba(255,255,255,0.1);
-  color:#d6c6ca;
-  font-size:13px;
-  font-weight:700;
-  cursor:pointer;
-  box-shadow:none;
-  transition:all .15s ease;
-}
-.num-btn::after{display:none}
-.num-btn:hover{background:#33282b;color:#fff;border-color:rgba(225,29,72,0.5);transform:translateY(-1px);box-shadow:none}
-.num-btn.act{
-  background:var(--ac);
-  color:#fff;
-  border-color:var(--ac);
-  box-shadow:0 4px 12px rgba(225,29,72,0.4);
-}
-
-.bottom-pager{
-  margin-top:28px;
-  padding-top:18px;
-  border-top:1px solid var(--bd);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  flex-wrap:wrap;
-}
 
 /* CUADROS DE VIDEOS */
 .yt-grid{
@@ -755,11 +810,11 @@ main{
 @keyframes mv{0%{background-position:0 0}50%{background-position:100% 100%}100%{background-position:0 0}}
 .lock{position:absolute;inset:0;background:rgba(8,5,6,.94);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:20px}
 
-/* MODALES REDISEÑADOS */
-.md{position:fixed;inset:0;background:rgba(0,0,0,.84);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:14px;z-index:80}
+/* ================= MODALES Y STUDIO DE SUBIDA + VERIFICACIÓN WHATSAPP (IMAGEN 5) ================= */
+.md{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:14px;z-index:80}
 .md.on{display:flex}
 .md>div{
-  background:linear-gradient(180deg, #170f12 0%, #100a0c 100%);
+  background:linear-gradient(180deg, #170f12 0%, #0f090b 100%);
   border:1px solid rgba(255,255,255,0.13);
   border-radius:22px;
   padding:24px;
@@ -767,9 +822,9 @@ main{
   width:100%;
   max-height:92vh;
   overflow:auto;
-  box-shadow:0 28px 70px rgba(0,0,0,0.9);
+  box-shadow:0 28px 70px rgba(0,0,0,0.92);
 }
-.md.wide>div{max-width:600px}
+.md.wide>div{max-width:610px}
 
 .md input,.md select,.md textarea{
   background:rgba(255,255,255,0.05);
@@ -784,18 +839,17 @@ main{
   transition:border-color .2s, background .2s;
 }
 .md input:focus,.md select:focus,.md textarea:focus{border-color:var(--ac);background:rgba(255,255,255,0.08)}
-.md label{display:block;margin:0 0 5px;font-size:12px;font-weight:700;color:#cbb8bc;text-transform:uppercase;letter-spacing:.4px}
+.md label{display:block;margin:0 0 5px;font-size:11.5px;font-weight:800;color:#cbb8bc;text-transform:uppercase;letter-spacing:.5px}
 .md label.ck{display:flex;gap:10px;align-items:flex-start;color:var(--tx);font-size:12.5px;line-height:1.45;text-transform:none;letter-spacing:0;font-weight:500;cursor:pointer}
 .md label.ck input{width:17px;height:17px;margin-top:2px;accent-color:var(--ac);flex-shrink:0}
 
-/* REDISEÑO COMPLETO DEL MODAL SUBIR VIDEO (IMAGEN 3) */
 .up-header{
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:12px;
   padding-bottom:14px;
-  margin-bottom:16px;
+  margin-bottom:14px;
   border-bottom:1px solid var(--bd);
 }
 .up-brand{display:flex;align-items:center;gap:12px}
@@ -803,24 +857,54 @@ main{
 .up-brand h3{margin:0;font-size:18px}
 .up-brand span{font-size:12px;color:var(--mu)}
 
+/* PASOS DE VERIFICACIÓN EN EL MODAL DE SUBIDA */
+.up-steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  margin-bottom:16px;
+}
+.up-step{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:10px;
+  padding:8px 10px;
+  font-size:11px;
+  color:var(--mu);
+  display:flex;
+  align-items:center;
+  gap:7px;
+}
+.up-step.act{
+  background:rgba(225,29,72,0.14);
+  border-color:rgba(225,29,72,0.45);
+  color:#fff;
+  font-weight:700;
+}
+.up-step b{
+  width:20px;height:20px;border-radius:50%;
+  background:var(--ac);color:#fff;font-size:11px;
+  display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+
 .drop-zone{
   position:relative;
   border:2px dashed rgba(225,29,72,0.5);
   background:radial-gradient(circle at 50% 50%, rgba(225,29,72,0.12), rgba(255,255,255,0.02));
   border-radius:16px;
-  padding:22px 16px;
+  padding:20px 16px;
   text-align:center;
   cursor:pointer;
   transition:all .2s ease;
-  margin-bottom:16px;
+  margin-bottom:15px;
 }
 .drop-zone:hover{border-color:var(--ac);background:rgba(225,29,72,0.16);transform:translateY(-1px)}
 .drop-zone input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
 .dz-ico{
-  width:46px;height:46px;border-radius:14px;
+  width:44px;height:44px;border-radius:13px;
   background:linear-gradient(135deg,#e11d48,#9f1239);
   color:#fff;display:inline-flex;align-items:center;justify-content:center;
-  font-size:20px;margin-bottom:8px;box-shadow:0 6px 18px rgba(225,29,72,0.4);
+  font-size:19px;margin-bottom:7px;box-shadow:0 6px 18px rgba(225,29,72,0.4);
 }
 .dz-title{display:block;font-size:14px;font-weight:700;color:#fff}
 .dz-sub{display:block;font-size:12px;color:var(--mu);margin-top:3px}
@@ -831,14 +915,15 @@ main{
   gap:12px;
   margin-bottom:12px;
 }
-@media (max-width:540px){.up-grid{grid-template-columns:1fr}}
+@media (max-width:540px){.up-grid{grid-template-columns:1fr}.up-steps{grid-template-columns:1fr}}
 
+/* SWITCH MODERNO PARA EXCLUSIVO RED */
 .toggle-box{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:10px;
-  background:rgba(225,29,72,0.1);
+  gap:12px;
+  background:rgba(225,29,72,0.09);
   border:1px solid rgba(225,29,72,0.35);
   border-radius:12px;
   padding:11px 14px;
@@ -846,6 +931,12 @@ main{
 }
 .toggle-box b{font-size:13px;color:#fff;display:block}
 .toggle-box small{font-size:11.5px;color:var(--mu)}
+.sw{position:relative;display:inline-block;width:44px;height:24px;flex-shrink:0}
+.sw input{opacity:0;width:0;height:0}
+.sw-sl{position:absolute;cursor:pointer;inset:0;background:rgba(255,255,255,0.16);border-radius:99px;transition:.25s}
+.sw-sl::before{content:"";position:absolute;height:18px;width:18px;left:3px;bottom:3px;background:#fff;border-radius:50%;transition:.25s}
+.sw input:checked + .sw-sl{background:var(--ac)}
+.sw input:checked + .sw-sl::before{transform:translateX(20px)}
 
 .rules-compact{
   background:rgba(225,29,72,0.09);
@@ -859,19 +950,25 @@ main{
 }
 .rules-compact strong{color:var(--pink)}
 
-.up-direct{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  flex-wrap:wrap;
-  background:rgba(255,255,255,0.03);
-  border:1px solid var(--bd);
-  border-radius:12px;
-  padding:10px 12px;
-  margin-top:14px;
-  font-size:12px;
-  color:var(--mu);
+/* PANTALLA DE VERIFICACIÓN WHATSAPP TRAS ENVIAR VIDEO */
+.verify-box{
+  text-align:center;
+  background:radial-gradient(circle at 50% 0%, rgba(37,211,102,0.15), rgba(255,255,255,0.02));
+  border:1px solid rgba(37,211,102,0.4);
+  border-radius:16px;
+  padding:22px 18px;
+}
+.verify-code{
+  display:inline-block;
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:2px;
+  color:#34d399;
+  background:rgba(0,0,0,0.5);
+  border:1px dashed rgba(52,211,153,0.5);
+  padding:8px 18px;
+  border-radius:10px;
+  margin:10px 0 14px;
 }
 
 .auth-head{text-align:center;margin-bottom:14px}
@@ -920,7 +1017,7 @@ a.l.r{color:var(--pink)}
   </div>
 </div>
 
-<!-- BARRA SUPERIOR -->
+<!-- BARRA SUPERIOR MEJORADA -->
 <header>
   <div class="hd-left">
     <button class="icon-btn" onclick="toggleSb()" title="Menú">☰</button>
@@ -946,7 +1043,7 @@ a.l.r{color:var(--pink)}
 </header>
 
 <div class="layout">
-  <!-- BARRA LATERAL CON fondototal.jpg + ICONOS VECTORIALES LIMPIOS -->
+  <!-- BARRA LATERAL -->
   <aside class="sidebar" id="sidebar">
     <div class="sb-item" id="nav-home" onclick="setCat('Todos');go('home')" title="Inicio">
       <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-10.5z"/></svg></span>
@@ -971,31 +1068,33 @@ a.l.r{color:var(--pink)}
       <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span>
       <span class="sb-txt">Mi cuenta</span>
     </div>
-    <div class="sb-item" onclick="op('mdU')" title="Subir video">
+    <div class="sb-item" onclick="openUpload()" title="Subir video">
       <span class="sb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 20h16"/></svg></span>
       <span class="sb-txt">Subir video</span>
     </div>
 
-    <!-- ESPECIAL DE NAVIDAD + CRONÓMETRO -->
-    <div class="sb-card" id="sbPromo"></div>
+    <!-- WIDGET 1: ESPECIAL DE NAVIDAD REDISEÑADO -->
+    <div class="sb-widget" id="sbPromo"></div>
 
-    <!-- COMUNIDAD Y SOPORTE DIRECTO -->
-    <div class="sb-card">
-      <div class="xmas-tag">✨ Comunidad Oficial</div>
-      <h4>Soporte y Contacto Directo</h4>
-      <p>Únete a Telegram para avisos diarios o contáctanos para activar tu plan VIP.</p>
-      <div class="sb-contact-stack">
-        <a class="btn-link btn-tg" href="https://t.me/storer1lazarus" target="_blank" rel="noopener">✈️ Grupo Telegram</a>
-        <a class="btn-link g" href="https://t.me/r1_lazarus" target="_blank" rel="noopener">📩 Admin @r1_lazarus</a>
-        <a class="btn-link btn-wa" href="https://wa.me/51912006214" target="_blank" rel="noopener">💬 WhatsApp Directo</a>
-        <button onclick="op('mdU')">⬆ Subir video</button>
+    <!-- WIDGET 2: COMUNIDAD Y SOPORTE OFICIAL REDISEÑADO -->
+    <div class="sb-widget">
+      <div class="w-head">
+        <span class="w-badge">✨ Comunidad Oficial</span>
       </div>
+      <h4>Soporte y Verificación</h4>
+      <p>Canales oficiales para soporte VIP y verificación de videos.</p>
+      <div class="action-grid-2">
+        <a class="btn-link btn-tg" href="https://t.me/storer1lazarus" target="_blank" rel="noopener">✈️ Telegram</a>
+        <a class="btn-link btn-wa" href="https://wa.me/51912006214" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn-link g" href="https://t.me/r1_lazarus" target="_blank" rel="noopener">👑 @r1_lazarus</a>
+        <a class="btn-link g" onclick="op('mdT')">🛡️ Reglas +18</a>
+      </div>
+      <button class="full-cta btn-pulse" onclick="openUpload()">⬆ Subir y Verificar Video</button>
     </div>
 
     <div class="sb-foot">
       © 2026 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED<br>
-      Solo mayores de 18 años.<br>
-      <a onclick="op('mdT')">Normas estrictas +18</a>
+      Solo mayores de 18 años · <a onclick="op('mdT')">Normas estrictas</a>
     </div>
   </aside>
 
@@ -1007,7 +1106,7 @@ a.l.r{color:var(--pink)}
 <nav class="mob-nav">
   <button id="mb-home" onclick="setCat('Todos');go('home')"><span>🏠</span>Inicio</button>
   <button id="mb-red" onclick="setCat('RED');go('home')"><span>★</span>RED</button>
-  <button onclick="op('mdU')"><span>➕</span>Subir</button>
+  <button onclick="openUpload()"><span>➕</span>Subir</button>
   <button id="mb-plans" onclick="go('plans')"><span>👑</span>Planes</button>
   <button id="mb-acc" onclick="U()?go('acc'):openAuth()"><span>👤</span>Cuenta</button>
 </nav>
@@ -1039,68 +1138,86 @@ a.l.r{color:var(--pink)}
   <div class="row"><button onclick="doAuth()">Continuar</button><button class="g" onclick="swAuth()" id="asw">Crear cuenta</button><button class="g" onclick="cl('mdA')">Cerrar</button></div>
 </div></div>
 
-<!-- MODAL SUBIR VIDEO TOTALMENTE REDISEÑADO (IMAGEN 3) -->
+<!-- MODAL SUBIR VIDEO CON VERIFICACIÓN OBLIGATORIA POR WHATSAPP Y ADMIN -->
 <div class="md wide" id="mdU"><div>
   <div class="up-header">
     <div class="up-brand">
       <img src="logo.jpg" alt="Subir video">
       <div>
         <h3>Publicar en 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</h3>
-        <span>Estudio de carga rápida y verificación +18</span>
+        <span>Todo video pasa por revisión del Admin vía WhatsApp antes de publicarse</span>
       </div>
     </div>
     <button class="icon-btn" onclick="cl('mdU')" title="Cerrar">✕</button>
   </div>
 
-  <!-- ZONA INTERACTIVA DE ARRASTRAR Y SOLTAR -->
-  <div class="drop-zone" id="dropZone">
-    <input id="uf" type="file" accept="video/*" onchange="onFilePick(this)">
-    <div class="dz-ico">⬆</div>
-    <span class="dz-title" id="dzTitle">Haz clic o arrastra tu video aquí</span>
-    <span class="dz-sub" id="dzSub">Formatos MP4, MOV, WEBM · Resolución recomendada HD/4K</span>
+  <!-- INDICADOR DE 3 PASOS -->
+  <div class="up-steps">
+    <div class="up-step act" id="st1"><b>1</b><span>Cargar datos</span></div>
+    <div class="up-step" id="st2"><b>2</b><span>Enviar por WhatsApp</span></div>
+    <div class="up-step" id="st3"><b>3</b><span>Aprobación Admin</span></div>
   </div>
 
-  <div class="up-grid">
-    <div>
-      <label>Título del video</label>
-      <input id="ut" maxlength="90" placeholder="Ej. Sesión exclusiva nocturna...">
+  <!-- FORMULARIO PASO 1 -->
+  <div id="upFormArea">
+    <div class="drop-zone" id="dropZone">
+      <input id="uf" type="file" accept="video/*" onchange="onFilePick(this)">
+      <div class="dz-ico">⬆</div>
+      <span class="dz-title" id="dzTitle">Haz clic o arrastra tu video aquí</span>
+      <span class="dz-sub" id="dzSub">Formatos MP4, MOV, WEBM · Resolución recomendada HD/4K</span>
     </div>
-    <div>
-      <label>Etiqueta / Colección</label>
-      <select id="uc"></select>
+
+    <div class="up-grid">
+      <div>
+        <label>Título del video</label>
+        <input id="ut" maxlength="90" placeholder="Ej. Sesión exclusiva nocturna...">
+      </div>
+      <div>
+        <label>Etiqueta / Colección</label>
+        <select id="uc"></select>
+      </div>
+    </div>
+
+    <label>Descripción</label>
+    <textarea id="ud" rows="2" placeholder="Describe brevemente el contenido del video..."></textarea>
+
+    <div class="toggle-box">
+      <div>
+        <b>Modo Exclusivo RED</b>
+        <small>Disponible únicamente para miembros con membresía VIP activa</small>
+      </div>
+      <label class="sw">
+        <input id="up" type="checkbox">
+        <span class="sw-sl"></span>
+      </label>
+    </div>
+
+    <div class="rules-compact">
+      <strong>Verificación Obligatoria (+18):</strong> Por seguridad, ningún video se publica automáticamente. Al continuar se generará tu código de revisión para enviarlo por <b>WhatsApp al Admin</b>; una vez verificado, aparecerá en la página.
+    </div>
+
+    <label class="ck" style="margin-bottom:16px">
+      <input id="ul" type="checkbox">
+      <span>Confirmo que soy mayor de 18 años, poseo los derechos del material y acepto enviarlo al Admin para su verificación.</span>
+    </label>
+
+    <div class="row" style="justify-content:flex-end">
+      <button class="g" onclick="cl('mdU')">Cancelar</button>
+      <button class="btn-wa" onclick="doUp()">💬 Registrar y enviar por WhatsApp</button>
     </div>
   </div>
 
-  <label>Descripción</label>
-  <textarea id="ud" rows="2" placeholder="Describe brevemente el contenido del video..."></textarea>
-
-  <div class="toggle-box">
-    <div>
-      <b>Modo Exclusivo RED</b>
-      <small>Disponible únicamente para miembros con membresía VIP activa</small>
-    </div>
-    <input id="up" type="checkbox" style="width:20px;height:20px;accent-color:var(--ac);cursor:pointer">
-  </div>
-
-  <div class="rules-compact">
-    <strong>Política de Tolerancia Cero:</strong> Prohibido contenido con menores de edad, gore, violencia extrema, delitos o material sin consentimiento. El incumplimiento conlleva baneo inmediato.
-  </div>
-
-  <label class="ck" style="margin-bottom:16px">
-    <input id="ul" type="checkbox">
-    <span>Confirmo que soy mayor de 18 años, poseo los derechos del material y cumplo las <b>normas estrictas</b>.</span>
-  </label>
-
-  <div class="row" style="justify-content:flex-end">
-    <button class="g" onclick="cl('mdU')">Cancelar</button>
-    <button class="btn-pulse" onclick="doUp()">Publicar video ahora</button>
-  </div>
-
-  <div class="up-direct">
-    <span>¿Prefieres enviar tu video por privado a administración?</span>
-    <div class="row">
-      <a class="btn-link btn-tg" style="padding:6px 11px;font-size:12px" href="https://t.me/r1_lazarus" target="_blank" rel="noopener">✈️ Telegram</a>
-      <a class="btn-link btn-wa" style="padding:6px 11px;font-size:12px" href="https://wa.me/51912006214" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <!-- PANTALLA PASO 2: ENVÍO A WHATSAPP PARA VERIFICACIÓN -->
+  <div id="upVerifyArea" style="display:none">
+    <div class="verify-box">
+      <div style="font-size:34px;margin-bottom:6px">⏳</div>
+      <h3 style="margin:0 0 6px">Video en cola de verificación</h3>
+      <p style="font-size:13px;color:var(--mu);margin:0">Tu video quedó registrado como <b>Pendiente</b>. Envía este código por WhatsApp al Administrador para que lo verifique y lo publique:</p>
+      <div class="verify-code" id="vCodeText">VER-0000</div>
+      <div class="row" style="justify-content:center;gap:10px">
+        <a class="btn-link btn-wa" id="vWaLink" href="#" target="_blank" rel="noopener">💬 Enviar ahora por WhatsApp</a>
+        <button class="g" onclick="cl('mdU');go('acc')">Ver en Mi cuenta</button>
+      </div>
     </div>
   </div>
 </div></div>
@@ -1144,14 +1261,23 @@ a.l.r{color:var(--pink)}
 function toast(msg){
   const b=$('toasts'),t=document.createElement('div');
   t.className='toast';t.textContent=msg;b.appendChild(t);
-  setTimeout(()=>t.remove(),3000);
+  setTimeout(()=>t.remove(),3200);
 }
 
 function onFilePick(inp){
   const f=inp.files&&inp.files[0];
   if(!f)return;
   $('dzTitle').textContent='✔ '+f.name;
-  $('dzSub').textContent=(f.size/(1024*1024)).toFixed(1)+' MB · Listo para publicar';
+  $('dzSub').textContent=(f.size/(1024*1024)).toFixed(1)+' MB · Listo para verificación';
+}
+
+function openUpload(){
+  if(need())return;
+  $('upFormArea').style.display='';
+  $('upVerifyArea').style.display='none';
+  $('st1').classList.add('act');
+  $('st2').classList.remove('act');
+  op('mdU');
 }
 
 // ====== VERIFICACIÓN DE MAYORÍA DE EDAD ======
@@ -1203,12 +1329,12 @@ let vids=[
   ["Ruta secreta por la selva","Viajes","RutaAndina",1,"19:45"],
   ["Preparación universitaria","Educación","ProfeJorge",1,"27:30"],
   ["Speedrun legendario","Juegos","GamerNorte",1,"14:12"]
-].map((x,i)=>({id:i,t:x[0],c:x[1],o:x[2],red:x[3],dur:x[4],col:COL[i%5],d:'Video exclusivo disponible en Team Lazarus RED.'}));
+].map((x,i)=>({id:i,t:x[0],c:x[1],o:x[2],red:x[3],dur:x[4],col:COL[i%5],status:'approved',d:'Video exclusivo disponible en Team Lazarus RED.'}));
 
 let db={users:{},cur:null,s:{},banned:{}};
 try{const r=JSON.parse(localStorage.getItem('tl')||'');if(r&&r.users)db=r}catch(e){}
 db.s=db.s||{};db.banned=db.banned||{};
-let view='home',curV=null,mode='login',cat='Todos',sort='rec',pageNum=1,seen={},repId=null;
+let view='home',curV=null,mode='login',cat='Todos',sort='rec',seen={},repId=null;
 
 const save=()=>{try{localStorage.setItem('tl',JSON.stringify(sb?{...db,users:{},cur:null}:db))}catch(e){}syncU()};
 function syncU(){const u=U();if(!sb||!u||!u.id)return;sb.from('profiles').update({name:u.name,data:{liked:u.liked||[],saved:u.saved||[],subs:u.subs||[],hist:u.hist||[]}}).eq('id',u.id).then(()=>{})}
@@ -1226,7 +1352,34 @@ const cl=id=>$(id).classList.remove('on'),op=id=>$(id).classList.add('on');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const S=id=>db.s[id]||(db.s[id]={v:id<10?300+id*731%9000:0,l:id<10?20+id*97%900:0,sh:0,cm:[],rep:[],hid:0});
 const active=u=>u&&(u.perm||(u.exp&&u.exp>Date.now()));
-function left(u){if(u.perm)return'VIP ∞';const r=u.exp-Date.now();if(r<=0)return'';const d=Math.floor(r/864e5),h=Math.floor(r%864e5/36e5),m=Math.floor(r%36e5/6e4),s=Math.floor(r%6e4/1e3);return `${d}d ${h}h ${m}m ${s}s`}
+
+/* RENDERIZADO DE CRONÓMETRO VIP EN BLOQUES SEGMENTADOS */
+function renderVipChrono(u){
+  if(u.perm){
+    return `<div class="vip-chrono" onclick="go('acc')" title="Membresía VIP Permanente">
+      <div class="vip-crown-ico">👑</div>
+      <div class="vip-chrono-info">
+        <span class="vip-chrono-lbl">VIP PERMANENTE</span>
+        <div class="vip-chrono-digits"><span>ACCESO ILIMITADO ∞</span></div>
+      </div>
+    </div>`;
+  }
+  const r=u.exp-Date.now();
+  if(r<=0)return'';
+  const d=String(Math.floor(r/864e5)).padStart(2,'0'),
+        h=String(Math.floor(r%864e5/36e5)).padStart(2,'0'),
+        m=String(Math.floor(r%36e5/6e4)).padStart(2,'0'),
+        s=String(Math.floor(r%6e4/1e3)).padStart(2,'0');
+  return `<div class="vip-chrono" onclick="go('acc')" title="Tiempo restante de membresía VIP">
+    <div class="vip-crown-ico">👑</div>
+    <div class="vip-chrono-info">
+      <span class="vip-chrono-lbl">VIP ACTIVO</span>
+      <div class="vip-chrono-digits">
+        <span>${d}d</span>:<span>${h}h</span>:<span>${m}m</span>:<span>${s}s</span>
+      </div>
+    </div>
+  </div>`;
+}
 
 function toggleSb(){
   if(window.innerWidth<=900)document.body.classList.toggle('sb-open');
@@ -1246,21 +1399,25 @@ function canWatch(v){const u=U();if(!u)return'login';if(active(u))return'ok';if(
 function renderSidebarPromo(){
   const u=U(),c=xcd(),el=$('sbPromo');
   if(!el)return;
+  const pct=u?Math.min(100,u.ref):0;
   el.innerHTML=`
-    <div class="xmas-tag">🎄 Especial de Navidad</div>
+    <div class="w-head">
+      <span class="w-badge">🎄 Especial Navidad</span>
+      <span class="w-pct">${pct}%</span>
+    </div>
     <h4>Gana 1 mes VIP gratis</h4>
     <p>Comparte la plataforma 100 veces y desbloquea acceso total.</p>
-    <div class="cd-grid">
-      <div class="cd-unit"><b>${c[0]}</b><span>Días</span></div>
-      <div class="cd-unit"><b>${c[1]}</b><span>Horas</span></div>
-      <div class="cd-unit"><b>${c[2]}</b><span>Min</span></div>
+    <div class="cd-capsule">
+      <div class="cd-cell"><b>${String(c[0]).padStart(2,'0')}</b><span>Días</span></div>
+      <div class="cd-cell"><b>${String(c[1]).padStart(2,'0')}</b><span>Horas</span></div>
+      <div class="cd-cell"><b>${String(c[2]).padStart(2,'0')}</b><span>Min</span></div>
     </div>
-    <div class="prog-row">
-      <span>Progreso</span>
+    <div class="prog-meta">
+      <span>Compartidos</span>
       <b>${u?u.ref:0} / 100</b>
     </div>
-    <div class="bar" style="margin-bottom:10px"><i style="width:${u?u.ref:0}%"></i></div>
-    <button class="gr btn-pulse" onclick="bar()">${u?'🎁 Ver mi progreso':'🎁 Participar ahora'}</button>
+    <div class="bar" style="margin-bottom:11px"><i style="width:${pct}%"></i></div>
+    <button class="gr full-cta" onclick="bar()">${u?'🎁 Ver mi progreso':'🎁 Participar ahora'}</button>
   `;
 }
 
@@ -1286,20 +1443,24 @@ function head(){
     return;
   }
 
+  const pendingCount=vids.filter(v=>v.status==='pending').length;
   const planBadge=active(u)
-    ? `<div class="vip-timer-pill" onclick="go('acc')" title="Ver estado VIP"><span class="vip-dot"></span><span>${left(u)}</span></div>`
+    ? renderVipChrono(u)
     : `<button class="btn-pulse" onclick="go('plans')">PREMIUM</button>`;
 
   a.innerHTML=`
     ${planBadge}
-    <button class="btn-white hide-mob" onclick="op('mdU')">+ Subir</button>
-    ${u.admin?'<button class="g" onclick="go(\'admin\')">🛠</button>':''}
-    <button class="g" onclick="go('acc')">${esc(u.name)}</button>
+    <button class="btn-white hide-mob" onclick="openUpload()">+ Subir</button>
+    ${u.admin?`<button class="g" onclick="go('admin')" title="Panel Admin">🛠 ${pendingCount?`<span class="tag warn" style="padding:1px 6px">${pendingCount}</span>`:''}</button>`:''}
+    <button class="user-chip" onclick="go('acc')">
+      <span class="user-chip-av">${esc(u.name[0].toUpperCase())}</span>
+      <span>${esc(u.name)}</span>
+    </button>
     ${themeBtn}
   `;
 }
 
-/* TARJETA DE VIDEO SIN PUNTO ROJO */
+/* TARJETA DE VIDEO LIMPIA */
 const card=v=>{
   return `<div class="yt-card" onclick="go('watch',${v.id})" onmouseenter="this.querySelector('video')?.play()" onmouseleave="const vid=this.querySelector('video');if(vid){vid.pause();vid.currentTime=0}">
     <div class="yt-thumb" style="background:linear-gradient(135deg,${v.col})">
@@ -1317,55 +1478,36 @@ const card=v=>{
   </div>`;
 };
 
-function setCat(c){cat=c;pageNum=1;render()}
-function setPage(n){pageNum=n;render();scrollTo({top:0,behavior:'smooth'})}
+function setCat(c){cat=c;render()}
 
 function render(){
   head();const m=$('m'),u=U();
   if(view==='home'){
     const q=$('q').value.toLowerCase();
-    let l=vids.filter(v=>!S(v.id).hid&&(v.t+v.o+v.c).toLowerCase().includes(q)&&(cat==='Todos'||(cat==='RED'?v.red:v.c===cat)));
+    // Solo muestra videos verificados/aprobados por el Admin
+    let l=vids.filter(v=>v.status!=='pending'&&!S(v.id).hid&&(v.t+v.o+v.c).toLowerCase().includes(q)&&(cat==='Todos'||(cat==='RED'?v.red:v.c===cat)));
     if(sort==='pop')l=[...l].sort((a,b)=>S(b.id).v-S(a.id).v);
 
-    // Rotación visual suave según página numérica elegida
-    if(pageNum>1&&l.length>1){
-      const shift=(pageNum-1)%l.length;
-      l=[...l.slice(shift),...l.slice(0,shift)];
-    }
-
-    const nums=[1,2,3,4,5,6,7,8,9,10];
-    const numButtons=nums.map(n=>`<button class="num-btn ${pageNum===n?'act':''}" onclick="setPage(${n})">${n}</button>`).join('');
-
     m.innerHTML=`
-    <!-- CABECERA DE CATÁLOGO: TODOS + RED (SIN PUNTO ROJO) + NÚMEROS -->
+    <!-- CABECERA DE CATÁLOGO LIMPIA (SIN PAGINACIÓN NUMÉRICA) -->
     <div class="catalog-head">
       <div class="cat-tabs">
         <button class="cat-tab ${cat==='Todos'&&sort==='rec'?'act':''}" onclick="sort='rec';setCat('Todos')">Todos</button>
         <button class="cat-tab red-pill ${cat==='RED'?'act':''}" onclick="setCat('RED')">RED</button>
         <button class="cat-tab ${sort==='pop'?'act':''}" onclick="sort=sort==='rec'?'pop':'rec';render()">${sort==='pop'?'Más vistos':'Nuevas'}</button>
       </div>
-
-      <div class="num-bar">
-        <span class="num-label">Páginas</span>
-        ${numButtons}
-      </div>
     </div>
 
     <!-- GRILLA DE VIDEOS -->
-    <div class="yt-grid">${l.map(card).join('')||'<p style="color:var(--mu)">No se encontraron videos.</p>'}</div>
-
-    <!-- PAGINACIÓN NUMÉRICA INFERIOR (ESTILO IMAGEN 5) -->
-    <div class="bottom-pager">
-      <span class="num-label">Nuevas</span>
-      ${numButtons}
-    </div>`;
+    <div class="yt-grid">${l.map(card).join('')||'<p style="color:var(--mu)">No se encontraron videos.</p>'}</div>`;
   }
   else if(view==='watch'){
     const v=vids.find(x=>x.id===curV),r=canWatch(v),s=S(v.id);let lock='';
-    if(s.hid)lock='<h3>⚠ Video en revisión</h3><p>Fue reportado y está oculto hasta que se revise.</p>';
+    if(v.status==='pending')lock='<h3>⏳ Video pendiente de verificación</h3><p style="color:var(--mu)">Este video está esperando aprobación del Administrador vía WhatsApp.</p>';
+    else if(s.hid)lock='<h3>⚠ Video en revisión</h3><p>Fue reportado y está oculto hasta que se revise.</p>';
     else if(r==='login')lock='<h3>Inicia sesión para ver</h3><p style="color:var(--mu)">Inicia sesión con Google, Telegram o tu correo.</p><button onclick="openAuth()">Iniciar sesión</button>';
     else if(r==='red')lock='<h2>Contenido RED</h2><p style="color:var(--mu)">Este video es exclusivo para miembros con plan activo.</p><button onclick="go(\'plans\')">Desbloquear con PREMIUM</button>';
-    const ok=r==='ok'&&!s.hid;
+    const ok=r==='ok'&&!s.hid&&v.status!=='pending';
     if(ok&&!seen[v.id]){seen[v.id]=1;s.v++;if(u){u.hist=[v.id,...(u.hist||[]).filter(x=>x!==v.id)].slice(0,30)}save()}
     const liked=u&&(u.liked||[]).includes(v.id),saved=u&&(u.saved||[]).includes(v.id),sub=u&&(u.subs||[]).includes(v.o);
     m.innerHTML=`
@@ -1392,13 +1534,41 @@ function render(){
         ${s.cm.map((c,i)=>`<div class="cm"><div class="av">${esc(c.u[0])}</div><div><b>${esc(c.u)}</b><br>${esc(c.t)}<br><a class="l" onclick="likeC(${v.id},${i})">👍 ${c.l||0}</a>${u&&u.name===c.u?` <a class="l r" onclick="delC(${v.id},${i})">Eliminar</a>`:''}</div></div>`).join('')||'<p style="color:var(--mu)">Sé el primero en comentar.</p>'}
       </div>
     </div>
-    <div><b>A continuación</b><br><br>${vids.filter(x=>x.id!==v.id&&!S(x.id).hid).slice(0,7).map(x=>`<div class="rel" onclick="go('watch',${x.id})"><div class="yt-thumb" style="background:linear-gradient(135deg,${x.col})">${x.red?'RED':'▶'}<span class="badge-dur">${x.dur||'10:00'}</span></div><div><h5>${esc(x.t)}</h5><p>${esc(x.o)}</p><p>${S(x.id).v} vistas</p></div></div>`).join('')}</div></div>`
+    <div><b>A continuación</b><br><br>${vids.filter(x=>x.id!==v.id&&x.status!=='pending'&&!S(x.id).hid).slice(0,7).map(x=>`<div class="rel" onclick="go('watch',${x.id})"><div class="yt-thumb" style="background:linear-gradient(135deg,${x.col})">${x.red?'RED':'▶'}<span class="badge-dur">${x.dur||'10:00'}</span></div><div><h5>${esc(x.t)}</h5><p>${esc(x.o)}</p><p>${S(x.id).v} vistas</p></div></div>`).join('')}</div></div>`
   }
   else if(view==='admin'){
     if(!u||!u.admin){go('home');return}
+    const pend=vids.filter(v=>v.status==='pending');
     m.innerHTML=`
     <div class="watch-topbar"><button class="btn-back" onclick="go('home')">← Volver a la pantalla principal</button></div>
-    <div class="box" style="max-width:480px;margin:auto"><h3 style="margin-top:0">🛠 Panel de administrador</h3>Correo del cliente<input id="ad_e" type="email"><br><br>Días a recargar<input id="ad_d" type="number" value="30"><br><br><div class="row"><button onclick="adm('days')">Recargar días</button><button class="gr" onclick="adm('perm')">VIP permanente</button><button class="g" onclick="adm('ban')">Banear</button><button class="g" onclick="adm('unban')">Desbanear</button></div><p id="ad_m"></p></div>`
+    <div class="sec">
+      <div class="box">
+        <h3 style="margin-top:0">✅ Videos pendientes de verificación (${pend.length})</h3>
+        <p style="font-size:13px;color:var(--mu)">Verifica el código enviado por WhatsApp antes de aprobar la publicación.</p>
+        ${pend.map(v=>`
+          <div style="border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px;background:rgba(255,255,255,0.03)">
+            <div class="row" style="justify-content:space-between">
+              <div>
+                <span class="tag warn">${esc(v.vCode||'VER-0000')}</span>
+                <b style="margin-left:6px">${esc(v.t)}</b>
+                <div style="font-size:12px;color:var(--mu);margin-top:4px">Usuario: ${esc(v.o)} (${esc(v.owner||'')}) · ${esc(v.c)} ${v.red?'· 🔴 RED':''}</div>
+              </div>
+              <div class="row">
+                <button class="gr" style="padding:7px 12px;font-size:12px" onclick="approveVid(${v.id})">✔ Verificar y publicar</button>
+                <button class="g" style="padding:7px 12px;font-size:12px" onclick="delV(${v.id})">✕ Rechazar</button>
+              </div>
+            </div>
+          </div>
+        `).join('')||'<p style="color:var(--mu)">No hay videos pendientes por verificar.</p>'}
+      </div>
+      <div class="box">
+        <h3 style="margin-top:0">🛠 Gestión de usuarios VIP</h3>
+        Correo del cliente<input id="ad_e" type="email"><br><br>
+        Días a recargar<input id="ad_d" type="number" value="30"><br><br>
+        <div class="row"><button onclick="adm('days')">Recargar días</button><button class="gr" onclick="adm('perm')">VIP permanente</button><button class="g" onclick="adm('ban')">Banear</button><button class="g" onclick="adm('unban')">Desbanear</button></div>
+        <p id="ad_m"></p>
+      </div>
+    </div>`
   }
   else if(view==='plans'){
     m.innerHTML=`
@@ -1413,18 +1583,36 @@ function render(){
   else if(view==='acc'){
     if(!u){go('home');return}
     const link=location.origin+location.pathname+'?ref='+u.code,mine=x=>vids.filter(v=>x.includes(v.id));
+    const myVids=vids.filter(v=>v.owner===u.email);
     m.innerHTML=`
     <div class="watch-topbar"><button class="btn-back" onclick="go('home')">← Volver a la pantalla principal</button></div>
     <div class="sec"><div>
-      <div class="box"><h3 style="margin-top:0">Mi cuenta</h3><p><b>${esc(u.name)}</b> · ${esc(u.email)}</p><p>Estado: ${active(u)?`<span class="tag vip">VIP activo</span> ${left(u)}`:'<span class="tag bad">Sin plan</span>'}</p><button class="g" onclick="logout()">Cerrar sesión</button></div>
+      <div class="box"><h3 style="margin-top:0">Mi cuenta</h3><p><b>${esc(u.name)}</b> · ${esc(u.email)}</p><p>Estado: ${active(u)?`<span class="tag vip">VIP activo</span>`:'<span class="tag bad">Sin plan</span>'}</p><button class="g" onclick="logout()">Cerrar sesión</button></div>
       <div class="box"><h3 style="margin-top:0">🎁 Comparte y gana 1 mes</h3><p style="color:var(--mu)">Cada vez que compartes suma 1. Al llegar a 100 recibes 30 días de plan mensual. Cada registro con tu enlace suma 10.</p><div class="bar"><i style="width:${u.ref}%"></i></div><p><b>${u.ref}/100 compartidos</b></p><input readonly value="${link}" onclick="this.select()" style="background:var(--glass);border:1px solid var(--bd);color:var(--tx);padding:9px;border-radius:8px;width:100%"><br><br><div class="row"><button onclick="share(0)">Compartir página</button>${sb?'':'<button class="g" onclick="addRef(U(),10);render()">Simular +10 (demo)</button>'}</div></div>
     </div>
     <div>
-      <div class="box"><h3 style="margin-top:0">Mis videos</h3>${vids.filter(v=>v.owner===u.email).map(v=>`<p>${esc(v.t)} <a class="l r" onclick="delV(${v.id})">Eliminar</a></p>`).join('')||'<p style="color:var(--mu)">Aún no subes videos.</p>'}</div>
+      <div class="box"><h3 style="margin-top:0">Mis videos y estado de verificación</h3>${myVids.map(v=>{
+        const waMsg=`Hola Admin @r1_lazarus, solicito verificar mi video en Team Lazarus | RED. Código: ${v.vCode||'VER-0000'} | Título: ${v.t} | Usuario: ${u.name}`;
+        return `<div style="border-bottom:1px solid var(--bd);padding:8px 0">
+          <b>${esc(v.t)}</b> ${v.status==='pending'?'<span class="tag warn">⏳ Pendiente Admin</span>':'<span class="tag vip">✔ Publicado</span>'}
+          <div class="row" style="margin-top:6px">
+            ${v.status==='pending'?`<a class="btn-link btn-wa" style="padding:5px 10px;font-size:11.5px" href="https://wa.me/${WA}?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener">💬 Enviar por WhatsApp (${esc(v.vCode||'')})</a>`:''}
+            <a class="l r" onclick="delV(${v.id})">Eliminar</a>
+          </div>
+        </div>`;
+      }).join('')||'<p style="color:var(--mu)">Aún no subes videos.</p>'}</div>
       <div class="box"><h3 style="margin-top:0">Guardados</h3>${mine(u.saved||[]).map(v=>`<p><a class="l" onclick="go('watch',${v.id})">${esc(v.t)}</a></p>`).join('')||'<p style="color:var(--mu)">Nada guardado.</p>'}</div>
       <div class="box"><h3 style="margin-top:0">Historial</h3>${mine(u.hist||[]).map(v=>`<p><a class="l" onclick="go('watch',${v.id})">${esc(v.t)}</a></p>`).join('')||'<p style="color:var(--mu)">Aún no ves videos.</p>'}</div>
     </div></div>`
   }
+}
+
+function approveVid(id){
+  const v=vids.find(x=>x.id===id);
+  if(!v)return;
+  v.status='approved';
+  render();
+  toast('✔ Video verificado y publicado en la página');
 }
 
 // ====== LOGIN CON GOOGLE Y TELEGRAM ======
@@ -1458,7 +1646,7 @@ function subs(o){if(need())return;const u=U();u.subs=u.subs||[];const i=u.subs.i
 function addC(id){if(need())return;const t=$('ci').value.trim();if(!t)return;S(id).cm.unshift({u:U().name,t,l:0});save();render();toast('💬 Comentario publicado')}
 function likeC(id,i){if(need())return;S(id).cm[i].l=(S(id).cm[i].l||0)+1;save();render()}
 function delC(id,i){S(id).cm.splice(i,1);save();render()}
-function delV(id){if(!confirm('¿Eliminar este video?'))return;vids=vids.filter(v=>v.id!==id);go('home');toast('🗑 Video eliminado')}
+function delV(id){if(!confirm('¿Eliminar este video?'))return;vids=vids.filter(v=>v.id!==id);if(view==='watch')go('home');else render();toast('🗑 Video eliminado')}
 function rep(id){if(need())return;repId=id;op('mdR')}
 function doRep(){
   const u=U(),s=S(repId),r=$('rr').value;
@@ -1543,15 +1731,45 @@ async function share(id){
   if(sb){await sb.rpc('add_share');await loadProfile()}else addRef(u,1);
   render()
 }
+
+/* SUBIDA CON VERIFICACIÓN OBLIGATORIA POR WHATSAPP Y ADMIN */
 function doUp(){
-  if(need())return;const u=U(),f=$('uf').files[0],t=$('ut').value.trim();
+  if(need())return;
+  const u=U(),f=$('uf').files[0],t=$('ut').value.trim(),catVal=$('uc').value,isRed=$('up').checked?1:0;
   if(!f||!t){alert('Elige un video y escribe un título.');return}
-  if(!$('ul').checked){alert('Debes aceptar las reglas estrictas (cero menores de edad, cero gore/violencia).');return}
-  vids.unshift({id:Date.now(),t,c:$('uc').value,o:u.name,owner:u.email,red:$('up').checked?1:0,dur:'Nuevo',col:COL[0],d:$('ud').value||'Sin descripción.',src:URL.createObjectURL(f)});
+  if(!$('ul').checked){alert('Debes aceptar las normas y enviar el video a verificación por WhatsApp.');return}
+
+  const vCode='VER-'+Math.floor(1000+Math.random()*9000);
+  vids.unshift({
+    id:Date.now(),
+    t,
+    c:catVal,
+    o:u.name,
+    owner:u.email,
+    red:isRed,
+    dur:'Pendiente',
+    col:COL[0],
+    status:'pending',
+    vCode,
+    d:$('ud').value||'Sin descripción.',
+    src:URL.createObjectURL(f)
+  });
+
+  const waText=`Hola Admin @r1_lazarus, acabo de subir un video en Team Lazarus | RED y solicito verificación.\n• Código: ${vCode}\n• Título: ${t}\n• Categoría: ${catVal}${isRed?' (RED)':''}\n• Usuario: ${u.name} (${u.email})`;
+  const waUrl=`https://wa.me/${WA}?text=${encodeURIComponent(waText)}`;
+
+  $('vCodeText').textContent=vCode;
+  $('vWaLink').href=waUrl;
+  $('upFormArea').style.display='none';
+  $('upVerifyArea').style.display='';
+  $('st2').classList.add('act');
+
   $('ul').checked=false;
   $('dzTitle').textContent='Haz clic o arrastra tu video aquí';
   $('dzSub').textContent='Formatos MP4, MOV, WEBM · Resolución recomendada HD/4K';
-  cl('mdU');go('home');toast('✔ Video publicado correctamente')
+  head();
+  window.open(waUrl,'_blank');
+  toast('⏳ Video registrado. Envíalo por WhatsApp para verificación.');
 }
 
 /* AMBIENTACIÓN NAVIDEÑA SUAVE AUTOMÁTICA */
