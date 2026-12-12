@@ -1,96 +1,434 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><title>𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</title>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</title>
 <meta name="description" content="Team Lazarus RED: plataforma de videos solo para mayores de 18 años, con videos RED exclusivos, planes en soles y barra de compartidos.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f1f1;--card:#fff;--tx:#1a1114;--mu:#7a6a6e;--bd:#e6dcdc;--ac:#e10613;--ac2:#8f0009;--ok:#12a150;--gr:#0b7a3b;--gd:#f2b705}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0708;--card:#161012;--tx:#f5eeee;--mu:#a8979b;--bd:#2c1f22}}
-:root[data-theme="dark"]{--bg:#0b0708;--card:#161012;--tx:#f5eeee;--mu:#a8979b;--bd:#2c1f22}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,Segoe UI,Arial,sans-serif}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:10px;align-items:center;padding:10px 14px;background:var(--card);flex-wrap:wrap;border-bottom:4px solid transparent;border-image:repeating-linear-gradient(90deg,var(--ac) 0 24px,var(--gr) 24px 48px,var(--gd) 48px 56px) 1}
-.logo{font-size:20px;cursor:pointer;white-space:nowrap}.logo b{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;padding:1px 8px;border-radius:6px;font-family:system-ui;font-size:16px;margin-left:2px}
-input,select,textarea{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:9px;font:inherit;width:100%}
-#q{flex:1;min-width:130px;max-width:420px}
-button{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border:0;border-radius:8px;padding:8px 13px;font:inherit;font-weight:600;cursor:pointer}
-button.g{background:var(--bd);color:var(--tx)}button.on{background:var(--tx);color:var(--bg)}button.gr{background:var(--gr)}
-.tag{font-size:12px;padding:4px 9px;border-radius:99px;background:var(--bd);font-weight:700}.tag.vip{background:var(--ok);color:#fff}.tag.bad{background:var(--ac);color:#fff}
-main{max-width:1150px;margin:auto;padding:14px}
-.xmas{position:relative;overflow:hidden;background:radial-gradient(circle at 12% 20%,#ff4d5a55,transparent 45%),linear-gradient(120deg,#5c0008,var(--ac) 58%,var(--gr));color:#fff;border-radius:16px;padding:18px 20px;margin-bottom:16px;display:grid;grid-template-columns:1.4fr auto 1fr;gap:18px;align-items:center;border:2px solid var(--gd);box-shadow:0 8px 24px #e1061340}
-.xmas small{display:block;opacity:.9;margin-top:3px}.xt{display:flex;gap:12px;align-items:center}.xt b{font-size:20px}.xe{font-size:44px;line-height:1}
-.cd{display:flex;gap:8px}.cd div{background:#0006;border-radius:10px;padding:8px 12px;text-align:center;min-width:58px}.cd b{display:block;font-size:22px}.cd span{font-size:11px;opacity:.85}
-.xs .bar{background:#0005;margin-bottom:6px}.xs .bar i{background:linear-gradient(90deg,var(--gd),#fff)}.xs button{margin-top:8px}
-@media (max-width:760px){.xmas{grid-template-columns:1fr}}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:6px}.chips button{white-space:nowrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
-.v{background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden;cursor:pointer;transition:.15s}.v:hover{transform:translateY(-3px);border-color:var(--ac)}
-.th{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;color:#fff;font-size:34px;position:relative}.th video{width:100%;height:100%;object-fit:cover}
-.pb{position:absolute;top:8px;left:8px;background:var(--ac);color:#fff;font-size:12px;padding:3px 8px;border-radius:6px;font-weight:800}
-.v .i{padding:10px}.v h4{margin:0 0 4px;font-size:15px}.v p{margin:0;color:var(--mu);font-size:13px}
-.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:14px}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.pl{border:2px solid var(--bd);border-radius:12px;padding:14px;text-align:center;background:var(--card)}.pl.hot{border-color:var(--ac)}.pl .pr{font-size:28px;font-weight:800;color:var(--ac)}.pl small{color:var(--mu)}
-.bar{height:16px;background:var(--bd);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac2),var(--ac),var(--gr));width:0;transition:width .4s}
-.player{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;color:#fff}.player video{width:100%;height:100%}
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#0d090a;
+  --bg-glow:radial-gradient(circle at 50% 0%, #3d121a 0%, #1a0b0e 45%, #0d090a 85%);
+  --card:rgba(26, 17, 20, 0.85);
+  --card-solid:#181012;
+  --glass:rgba(255, 255, 255, 0.04);
+  --glass-hover:rgba(255, 255, 255, 0.08);
+  --tx:#ffffff;
+  --mu:#a8999c;
+  --bd:rgba(255, 255, 255, 0.1);
+  --ac:#e11d48;
+  --ac2:#9f1239;
+  --pink-txt:#d87a8a;
+  --ok:#10b981;
+  --gr:#0b7a3b;
+  --gd:#f2b705;
+}
+:root[data-theme="light"]{
+  --bg:#f5f2f3;
+  --bg-glow:radial-gradient(circle at 50% 0%, #ffe4e6 0%, #f5f2f3 60%);
+  --card:rgba(255, 255, 255, 0.92);
+  --card-solid:#ffffff;
+  --glass:rgba(0, 0, 0, 0.04);
+  --glass-hover:rgba(0, 0, 0, 0.08);
+  --tx:#181012;
+  --mu:#6e5d61;
+  --bd:rgba(0, 0, 0, 0.1);
+  --pink-txt:#be123c;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  background-image:var(--bg-glow);
+  background-attachment:fixed;
+  color:var(--tx);
+  font-family:'Plus Jakarta Sans',system-ui,Segoe UI,Arial,sans-serif;
+  min-height:100vh;
+}
+
+/* BARRA DE NAVEGACIÓN SUPERIOR */
+header{
+  position:sticky;
+  top:env(safe-area-inset-top,0px);
+  z-index:15;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  padding:10px 18px;
+  background:rgba(13, 9, 10, 0.82);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  flex-wrap:wrap;
+  border-bottom:1px solid var(--bd);
+}
+:root[data-theme="light"] header{background:rgba(255,255,255,0.85)}
+
+.logo{
+  font-size:19px;
+  cursor:pointer;
+  white-space:nowrap;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:700;
+}
+.logo img{
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  object-fit:cover;
+  border:1.5px solid var(--ac);
+}
+.logo b{
+  background:linear-gradient(135deg,var(--ac),var(--ac2));
+  color:#fff;
+  padding:2px 8px;
+  border-radius:6px;
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:13px;
+  letter-spacing:.5px;
+}
+
+input,select,textarea{
+  background:var(--glass);
+  color:var(--tx);
+  border:1px solid var(--bd);
+  border-radius:10px;
+  padding:9px 12px;
+  font:inherit;
+  width:100%;
+  outline:none;
+  transition:.2s;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--ac);background:rgba(225,29,72,0.06)}
+#q{flex:1;min-width:140px;max-width:380px}
+
+/* BOTONES ESTILO REFERENCIA */
+button{
+  background:linear-gradient(135deg,#e11d48,#be123c);
+  color:#fff;
+  border:0;
+  border-radius:10px;
+  padding:9px 16px;
+  font:inherit;
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+  transition:transform .15s, box-shadow .2s, background .2s;
+  box-shadow:0 4px 14px rgba(225, 29, 72, 0.35);
+}
+button:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(225, 29, 72, 0.5)}
+button.g{
+  background:var(--glass);
+  color:var(--tx);
+  border:1px solid var(--bd);
+  box-shadow:none;
+}
+button.g:hover{background:var(--glass-hover);border-color:rgba(255,255,255,0.2)}
+button.on{background:var(--tx);color:var(--bg);box-shadow:none}
+button.gr{background:linear-gradient(135deg,#10b981,#047857);box-shadow:0 4px 14px rgba(16,185,129,0.3)}
+
+.tag{font-size:12px;padding:4px 10px;border-radius:99px;background:var(--glass);border:1px solid var(--bd);font-weight:700}
+.tag.vip{background:rgba(16,185,129,0.18);border-color:var(--ok);color:#34d399}
+.tag.bad{background:rgba(225,29,72,0.18);border-color:var(--ac);color:#fb7185}
+
+main{max-width:1160px;margin:auto;padding:16px}
+
+/* HERO / BARRA CENTRAL CON LOGO Y NOMBRE (ESTILO IMAGEN 1) */
+.hero-brand{
+  position:relative;
+  text-align:center;
+  padding:38px 20px 30px;
+  margin-bottom:22px;
+  border-radius:22px;
+  background:radial-gradient(circle at 50% 15%, rgba(225, 29, 72, 0.22), rgba(20, 12, 15, 0.75) 70%);
+  border:1px solid var(--bd);
+  backdrop-filter:blur(12px);
+  overflow:hidden;
+}
+.hero-avatar{
+  width:92px;
+  height:92px;
+  margin:0 auto 14px;
+  border-radius:50%;
+  padding:3px;
+  background:linear-gradient(135deg, #fb7185, #e11d48, #881337);
+  box-shadow:0 0 28px rgba(225, 29, 72, 0.45);
+}
+.hero-avatar img{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;
+  background:#140c0e;
+}
+.hero-pill{
+  display:inline-block;
+  padding:6px 16px;
+  border-radius:99px;
+  background:rgba(255, 255, 255, 0.06);
+  border:1px solid rgba(255, 255, 255, 0.12);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+  color:#e2d8da;
+  margin-bottom:14px;
+}
+.hero-title{
+  margin:0 0 12px;
+  line-height:1.12;
+}
+.hero-title .top-w{
+  display:block;
+  font-size:clamp(28px, 4.5vw, 44px);
+  font-weight:800;
+  color:var(--tx);
+  letter-spacing:-0.5px;
+}
+.hero-title .brand-script{
+  display:block;
+  font-family:'Lobster', cursive, serif;
+  font-size:clamp(34px, 5.5vw, 54px);
+  font-weight:400;
+  color:var(--pink-txt);
+  text-shadow:0 4px 24px rgba(225, 29, 72, 0.35);
+  margin-top:2px;
+}
+.hero-sub{
+  max-width:560px;
+  margin:0 auto 22px;
+  color:var(--mu);
+  font-size:14.5px;
+  line-height:1.55;
+}
+.hero-btns{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-bottom:24px;
+}
+.hero-btns button{
+  padding:11px 22px;
+  border-radius:11px;
+  font-size:14px;
+}
+.hero-badges{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.h-badge{
+  background:rgba(255, 255, 255, 0.04);
+  border:1px solid rgba(255, 255, 255, 0.09);
+  padding:8px 15px;
+  border-radius:10px;
+  font-size:12.5px;
+  color:#d6c9cc;
+  font-weight:500;
+}
+.h-badge b{color:#fb7185;font-weight:700}
+
+/* BANNER NAVIDAD ADAPTADO AL TEMA OSCURO */
+.xmas{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(120deg, rgba(136,19,55,0.45), rgba(225,29,72,0.28) 55%, rgba(16,185,129,0.22));
+  color:#fff;
+  border-radius:16px;
+  padding:16px 20px;
+  margin-bottom:20px;
+  display:grid;
+  grid-template-columns:1.4fr auto 1fr;
+  gap:18px;
+  align-items:center;
+  border:1px solid rgba(242, 183, 5, 0.45);
+  box-shadow:0 8px 28px rgba(0, 0, 0, 0.35);
+}
+.xmas small{display:block;opacity:.88;margin-top:3px}
+.xt{display:flex;gap:12px;align-items:center}
+.xt b{font-size:18px}
+.xe{font-size:38px;line-height:1}
+.cd{display:flex;gap:8px}
+.cd div{background:rgba(0,0,0,0.45);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:7px 12px;text-align:center;min-width:56px}
+.cd b{display:block;font-size:20px;color:#fb7185}
+.cd span{font-size:11px;opacity:.8}
+.xs .bar{background:rgba(0,0,0,0.45);margin-bottom:6px}
+.xs .bar i{background:linear-gradient(90deg,#fb7185,var(--gd))}
+.xs button{margin-top:8px;padding:7px 13px;font-size:13px}
+@media (max-width:780px){.xmas{grid-template-columns:1fr}}
+
+/* CHIPS DE CATEGORÍAS */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:10px}
+.chips button{white-space:nowrap;padding:7px 14px;font-size:13px;border-radius:99px}
+
+/* GRILLA DE VIDEOS */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:16px}
+.v{
+  background:var(--card);
+  border:1px solid var(--bd);
+  border-radius:14px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:transform .18s, border-color .18s, box-shadow .18s;
+}
+.v:hover{
+  transform:translateY(-4px);
+  border-color:rgba(225, 29, 72, 0.55);
+  box-shadow:0 10px 24px rgba(0, 0, 0, 0.45);
+}
+.th{
+  aspect-ratio:16/9;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:32px;
+  position:relative;
+}
+.th video{width:100%;height:100%;object-fit:cover}
+.pb{
+  position:absolute;
+  top:8px;
+  left:8px;
+  background:rgba(225, 29, 72, 0.92);
+  color:#fff;
+  font-size:11px;
+  padding:3px 8px;
+  border-radius:6px;
+  font-weight:800;
+  letter-spacing:.4px;
+}
+.v .i{padding:12px}
+.v h4{margin:0 0 5px;font-size:15px;font-weight:700}
+.v p{margin:0;color:var(--mu);font-size:12.5px}
+
+.box{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:14px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.pl{border:1px solid var(--bd);border-radius:16px;padding:20px 16px;text-align:center;background:var(--card);transition:.2s}
+.pl:hover{border-color:var(--ac);transform:translateY(-3px)}
+.pl.hot{border:2px solid var(--ac);background:radial-gradient(circle at 50% 0%, rgba(225,29,72,0.16), var(--card) 75%)}
+.pl .pr{font-size:30px;font-weight:800;color:#fb7185;margin:6px 0}
+.pl small{color:var(--mu)}
+
+.bar{height:14px;background:var(--glass);border:1px solid var(--bd);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac2),var(--ac),#fb7185);width:0;transition:width .4s}
+
+.player{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;color:#fff;border:1px solid var(--bd)}
+.player video{width:100%;height:100%}
 .demo{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:20px;text-align:center;padding:10px;animation:mv 6s linear infinite;background-size:300% 300%}
 @keyframes mv{0%{background-position:0 0}50%{background-position:100% 100%}100%{background-position:0 0}}
-.lock{position:absolute;inset:0;background:rgba(10,0,2,.93);display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;text-align:center;padding:20px}
-.md{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;padding:14px;z-index:20}.md.on{display:flex}
-.md>div{background:var(--card);border-radius:14px;padding:20px;max-width:460px;width:100%;max-height:90vh;overflow:auto}
-.md label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mu)}.md label.ck{display:flex;gap:8px;align-items:flex-start;color:var(--tx)}.md label.ck input{width:auto;margin-top:3px}
+.lock{position:absolute;inset:0;background:rgba(13,9,10,.94);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:20px}
+
+.md{position:fixed;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:14px;z-index:30}
+.md.on{display:flex}
+.md>div{background:var(--card-solid);border:1px solid var(--bd);border-radius:16px;padding:22px;max-width:460px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,0.6)}
+.md label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mu)}
+.md label.ck{display:flex;gap:8px;align-items:flex-start;color:var(--tx)}
+.md label.ck input{width:auto;margin-top:3px}
+
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.sec{display:flex;flex-wrap:wrap;gap:20px}.sec>div:first-child{flex:2;min-width:290px}.sec>div:last-child{flex:1;min-width:230px}
-.cm{display:flex;gap:10px;margin:12px 0}.av{width:34px;height:34px;border-radius:50%;background:var(--ac);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
-.rel{display:flex;gap:8px;cursor:pointer;margin-bottom:10px}.rel .th{width:130px;flex:none;border-radius:8px;font-size:20px}.rel h5{margin:0;font-size:13px}.rel p{margin:2px 0;font-size:12px;color:var(--mu)}
-a.l{cursor:pointer;font-size:13px;color:var(--mu)}a.l.r{color:var(--ac)}
-footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 14px}footer a{color:var(--ac);cursor:pointer}
-.sn{position:fixed;top:-20px;z-index:50;color:#fff;pointer-events:none;animation:fall linear infinite;text-shadow:0 0 3px #0006}
+.sec{display:flex;flex-wrap:wrap;gap:20px}
+.sec>div:first-child{flex:2;min-width:290px}
+.sec>div:last-child{flex:1;min-width:230px}
+.cm{display:flex;gap:10px;margin:12px 0}
+.av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#e11d48,#881337);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.rel{display:flex;gap:10px;cursor:pointer;margin-bottom:10px;padding:6px;border-radius:10px;transition:.15s}
+.rel:hover{background:var(--glass)}
+.rel .th{width:130px;flex:none;border-radius:8px;font-size:20px}
+.rel h5{margin:0;font-size:13.5px}
+.rel p{margin:3px 0;font-size:12px;color:var(--mu)}
+a.l{cursor:pointer;font-size:13px;color:var(--mu)}
+a.l.r{color:#fb7185}
+
+footer{text-align:center;color:var(--mu);font-size:13px;padding:28px 14px;border-top:1px solid var(--bd);margin-top:30px}
+footer a{color:#fb7185;cursor:pointer}
+
+.sn{position:fixed;top:-20px;z-index:50;color:#fff;pointer-events:none;animation:fall linear infinite;text-shadow:0 0 4px #0008}
 @keyframes fall{to{transform:translateY(105vh) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.sn{display:none}.demo{animation:none}}
-</style></head><body>
+</style>
+</head>
+<body>
+
 <header>
-<span class="logo" onclick="go('home')">🎄 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | <b>RED</b></span>
-<input id="q" placeholder="Buscar videos o canales" oninput="go('home')">
-<span id="tm" class="tag"></span>
-<button class="g" onclick="go('plans')">Planes</button><button class="g" onclick="th()" title="Tema">◐</button><button class="g" onclick="snow()" title="Nieve">❄</button>
-<span id="au"></span>
+  <span class="logo" onclick="go('home')">
+    <img src="logito.jpg" alt="Logo Team Lazarus" onerror="this.style.display='none'">
+    <span>𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘</span> <b>RED</b>
+  </span>
+  <input id="q" placeholder="Buscar videos o canales..." oninput="go('home')">
+  <span id="tm" class="tag"></span>
+  <button class="g" onclick="go('plans')">Planes</button>
+  <button class="g" onclick="th()" title="Cambiar tema">◐</button>
+  <button class="g" onclick="snow()" title="Nieve">❄</button>
+  <span id="au"></span>
 </header>
+
 <main id="m"></main>
-<footer>© 2026 Team Lazarus | RED · Solo mayores de 18 años · <a onclick="op('mdT')">Normas y políticas</a></footer>
 
+<footer>
+  © 2026 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED · Solo mayores de 18 años · <a onclick="op('mdT')">Normas y políticas</a>
+</footer>
+
+<!-- MODAL AUTH -->
 <div class="md" id="mdA"><div>
-<h3 id="at">Iniciar sesión</h3>
-<div id="nw"><label>Nombre de canal</label><input id="an"><label>Fecha de nacimiento</label><input id="ab" type="date"></div>
-<label>Correo</label><input id="ae" type="email"><label>Contraseña (mínimo 6)</label><input id="ap" type="password">
-<div id="tk"><label class="ck"><input id="ac" type="checkbox"><span>Declaro que soy <b>mayor de 18 años</b> y acepto las <a style="color:var(--ac);cursor:pointer" onclick="op('mdT')">normas</a>.</span></label></div>
-<p id="aerr" style="color:var(--ac);font-size:13px"></p>
-<div class="row"><button onclick="doAuth()">Continuar</button><button class="g" onclick="swAuth()" id="asw">Crear cuenta</button><button class="g" onclick="cl('mdA')">Cerrar</button></div>
+  <h3 id="at" style="margin-top:0">Iniciar sesión</h3>
+  <div id="nw"><label>Nombre de canal</label><input id="an" placeholder="Ej. LazarusVIP"><label>Fecha de nacimiento</label><input id="ab" type="date"></div>
+  <label>Correo</label><input id="ae" type="email" placeholder="correo@ejemplo.com">
+  <label>Contraseña (mínimo 6)</label><input id="ap" type="password" placeholder="••••••">
+  <div id="tk"><label class="ck"><input id="ac" type="checkbox"><span>Declaro que soy <b>mayor de 18 años</b> y acepto las <a style="color:#fb7185;cursor:pointer" onclick="op('mdT')">normas</a>.</span></label></div>
+  <p id="aerr" style="color:#fb7185;font-size:13px"></p>
+  <div class="row"><button onclick="doAuth()">Continuar</button><button class="g" onclick="swAuth()" id="asw">Crear cuenta</button><button class="g" onclick="cl('mdA')">Cerrar</button></div>
 </div></div>
 
+<!-- MODAL SUBIR -->
 <div class="md" id="mdU"><div>
-<h3>Subir video</h3>
-<label>Archivo de video</label><input id="uf" type="file" accept="video/*">
-<label>Título</label><input id="ut" maxlength="90"><label>Descripción</label><textarea id="ud" rows="2"></textarea>
-<label>Categoría</label><select id="uc"></select>
-<label class="ck"><input id="up" type="checkbox"><span>🔴 Video RED (solo para miembros con plan)</span></label>
-<label class="ck"><input id="ul" type="checkbox"><span>Confirmo que el video es mío, <b>no contiene menores de edad ni contenido ilegal</b> y que todos los que aparecen son mayores de 18 años. Si incumplo seré <b>baneado</b>.</span></label>
-<div class="row" style="margin-top:12px"><button onclick="doUp()">Publicar</button><button class="g" onclick="cl('mdU')">Cancelar</button></div>
+  <h3 style="margin-top:0">Subir video</h3>
+  <label>Archivo de video</label><input id="uf" type="file" accept="video/*">
+  <label>Título</label><input id="ut" maxlength="90" placeholder="Título llamativo">
+  <label>Descripción</label><textarea id="ud" rows="2" placeholder="Detalles del video..."></textarea>
+  <label>Categoría</label><select id="uc"></select>
+  <label class="ck"><input id="up" type="checkbox"><span>🔴 Video RED (solo para miembros con plan)</span></label>
+  <label class="ck"><input id="ul" type="checkbox"><span>Confirmo que el video es mío, <b>no contiene menores de edad ni contenido ilegal</b> y que todos los que aparecen son mayores de 18 años. Si incumplo seré <b>baneado</b>.</span></label>
+  <div class="row" style="margin-top:14px"><button onclick="doUp()">Publicar</button><button class="g" onclick="cl('mdU')">Cancelar</button></div>
 </div></div>
 
+<!-- MODAL NORMAS -->
 <div class="md" id="mdT"><div>
-<h3>Normas y políticas</h3>
-<p><b>🔞 Solo mayores de 18 años.</b> Para crear cuenta, subir o ver contenido debes tener 18 años cumplidos.</p>
-<p><b>Está prohibido subir:</b></p>
-<ul><li>Cualquier contenido con menores de edad en situaciones sexuales, desnudez o que los exponga a riesgo.</li><li>Contenido ilegal: explotación, trata, violencia extrema, drogas, estafas o contenido sin consentimiento.</li><li>Videos que no sean tuyos o que violen derechos de autor.</li><li>Acoso, odio o amenazas.</li></ul>
-<p><b>Sanción:</b> quien suba este contenido será <b>baneado de forma permanente</b>, perderá su plan sin reembolso y el caso podrá ser reportado a las autoridades.</p>
-<p><b>Reportes:</b> usa el botón “Reportar” en cada video. Los videos reportados por menores o contenido ilegal se ocultan hasta ser revisados.</p>
-<button onclick="cl('mdT')">Entendido</button>
+  <h3 style="margin-top:0">Normas y políticas</h3>
+  <p><b>🔞 Solo mayores de 18 años.</b> Para crear cuenta, subir o ver contenido debes tener 18 años cumplidos.</p>
+  <p><b>Está prohibido subir:</b></p>
+  <ul>
+    <li>Cualquier contenido con menores de edad en situaciones sexuales, desnudez o que los exponga a riesgo.</li>
+    <li>Contenido ilegal: explotación, trata, violencia extrema, drogas, estafas o contenido sin consentimiento.</li>
+    <li>Videos que no sean tuyos o que violen derechos de autor.</li>
+    <li>Acoso, odio o amenazas.</li>
+  </ul>
+  <p><b>Sanción:</b> quien suba este contenido será <b>baneado de forma permanente</b>, perderá su plan sin reembolso y el caso podrá ser reportado a las autoridades.</p>
+  <p><b>Reportes:</b> usa el botón “Reportar” en cada video. Los videos reportados por menores o contenido ilegal se ocultan hasta ser revisados.</p>
+  <button onclick="cl('mdT')">Entendido</button>
 </div></div>
 
+<!-- MODAL REPORTAR -->
 <div class="md" id="mdR"><div>
-<h3>Reportar video</h3>
-<select id="rr"><option value="menores">Involucra menores de edad</option><option value="ilegal">Contenido ilegal</option><option value="derechos">Derechos de autor</option><option value="acoso">Acoso u odio</option></select><br><br>
-<div class="row"><button onclick="doRep()">Enviar reporte</button><button class="g" onclick="cl('mdR')">Cancelar</button></div>
+  <h3 style="margin-top:0">Reportar video</h3>
+  <select id="rr">
+    <option value="menores">Involucra menores de edad</option>
+    <option value="ilegal">Contenido ilegal</option>
+    <option value="derechos">Derechos de autor</option>
+    <option value="acoso">Acoso u odio</option>
+  </select><br><br>
+  <div class="row"><button onclick="doRep()">Enviar reporte</button><button class="g" onclick="cl('mdR')">Cancelar</button></div>
 </div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
@@ -99,20 +437,45 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:24px 14px}footer
 const SB_URL='',SB_KEY='';            // pega tu Project URL y tu anon key
 const WA='51999999999',YAPE='999 999 999'; // tu WhatsApp (con 51) y tu número de Yape/Plin
 let sb=null;try{if(SB_URL&&SB_KEY)sb=supabase.createClient(SB_URL,SB_KEY)}catch(e){}
-const PLANS=[{id:'m',n:'Mensual',d:30,p:20},{id:'b',n:'60 días',d:60,p:50},{id:'t',n:'120 días',d:120,p:90},{id:'v',n:'VIP Permanente',d:0,p:200}];
-const CATS=['Todos','Navidad','Música','Educación','Juegos','Cocina','Viajes','RED'];
-const COL=['#e10613,#3a0005','#0b7a3b,#06210f','#b30012,#16080a','#ff2d55,#5a0016','#c1121f,#000'];
-let vids=[["Panetón casero para Navidad","Navidad","SazónLima",0],["Villancicos en guitarra","Navidad","AcordesPE",0],["Machu Picchu en 4 días","Viajes","RutaAndina",0],["Matemática para el colegio","Educación","ProfeJorge",0],["Torneo de barrio: final","Juegos","GamerNorte",0],["Cena navideña de lujo","Navidad","SazónLima",1],["Curso completo de piano","Música","AcordesPE",1],["Ruta secreta por la selva","Viajes","RutaAndina",1],["Preparación universitaria","Educación","ProfeJorge",1],["Speedrun legendario","Juegos","GamerNorte",1]].map((x,i)=>({id:i,t:x[0],c:x[1],o:x[2],red:x[3],col:COL[i%5],d:'Video demostrativo del canal.'}));
+
+const PLANS=[
+  {id:'m',n:'Mensual',d:30,p:20},
+  {id:'b',n:'60 días',d:60,p:50},
+  {id:'t',n:'120 días',d:120,p:90},
+  {id:'v',n:'VIP Permanente',d:0,p:200}
+];
+const CATS=['Todos','RED','Navidad','Música','Educación','Juegos','Cocina','Viajes'];
+const COL=['#e11d48,#2a0610','#881337,#16070c','#be123c,#1a080d','#9f1239,#0f0608','#e11d48,#4c0519'];
+
+let vids=[
+  ["Panetón casero para Navidad","Navidad","SazónLima",0],
+  ["Villancicos en guitarra","Navidad","AcordesPE",0],
+  ["Machu Picchu en 4 días","Viajes","RutaAndina",0],
+  ["Matemática para el colegio","Educación","ProfeJorge",0],
+  ["Torneo de barrio: final","Juegos","GamerNorte",0],
+  ["Cena navideña de lujo","Navidad","SazónLima",1],
+  ["Curso completo de piano","Música","AcordesPE",1],
+  ["Ruta secreta por la selva","Viajes","RutaAndina",1],
+  ["Preparación universitaria","Educación","ProfeJorge",1],
+  ["Speedrun legendario","Juegos","GamerNorte",1]
+].map((x,i)=>({id:i,t:x[0],c:x[1],o:x[2],red:x[3],col:COL[i%5],d:'Video exclusivo disponible en Team Lazarus RED.'}));
+
 let db={users:{},cur:null,s:{},banned:{}};
 try{const r=JSON.parse(localStorage.getItem('tl')||'');if(r&&r.users)db=r}catch(e){}
 db.s=db.s||{};db.banned=db.banned||{};
 let view='home',curV=null,mode='login',cat='Todos',sort='rec',seen={},repId=null,snowOn=true;
+
 const save=()=>{try{localStorage.setItem('tl',JSON.stringify(sb?{...db,users:{},cur:null}:db))}catch(e){}syncU()};
 function syncU(){const u=U();if(!sb||!u||!u.id)return;sb.from('profiles').update({name:u.name,data:{liked:u.liked||[],saved:u.saved||[],subs:u.subs||[],hist:u.hist||[]}}).eq('id',u.id).then(()=>{})}
-async function loadProfile(){const {data:{user}}=await sb.auth.getUser();if(!user)return false;
- const {data:p,error}=await sb.from('profiles').select('*').eq('id',user.id).single();if(error||!p)return false;
- if(p.banned){await sb.auth.signOut();db.cur=null;return 'ban'}
- const d=p.data||{};db.users[p.email]={id:p.id,email:p.email,name:p.name,exp:+p.exp,perm:p.perm?1:0,ref:p.ref,code:p.code,admin:p.is_admin,free:[],liked:d.liked||[],saved:d.saved||[],subs:d.subs||[],hist:d.hist||[]};db.cur=p.email;return true}
+async function loadProfile(){
+  const {data:{user}}=await sb.auth.getUser();if(!user)return false;
+  const {data:p,error}=await sb.from('profiles').select('*').eq('id',user.id).single();if(error||!p)return false;
+  if(p.banned){await sb.auth.signOut();db.cur=null;return 'ban'}
+  const d=p.data||{};
+  db.users[p.email]={id:p.id,email:p.email,name:p.name,exp:+p.exp,perm:p.perm?1:0,ref:p.ref,code:p.code,admin:p.is_admin,free:[],liked:d.liked||[],saved:d.saved||[],subs:d.subs||[],hist:d.hist||[]};
+  db.cur=p.email;return true
+}
+
 const U=()=>db.users[db.cur],$=id=>document.getElementById(id);
 const cl=id=>$(id).classList.remove('on'),op=id=>$(id).classList.add('on');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -120,48 +483,142 @@ const S=id=>db.s[id]||(db.s[id]={v:id<10?300+id*731%9000:0,l:id<10?20+id*97%900:
 const active=u=>u&&(u.perm||(u.exp&&u.exp>Date.now()));
 function left(u){if(u.perm)return'VIP ∞';const r=u.exp-Date.now();if(r<=0)return'';const d=Math.floor(r/864e5),h=Math.floor(r%864e5/36e5),m=Math.floor(r%36e5/6e4),s=Math.floor(r%6e4/1e3);return `${d}d ${h}h ${m}m ${s}s`}
 const go=(v,id)=>{view=v;curV=id;render();scrollTo(0,0)};
-function th(){const d=document.documentElement,dark=getComputedStyle(d).getPropertyValue('--bg').trim()==='#0b0708';d.dataset.theme=dark?'light':'dark'}
-function xdays(){const n=new Date(),x=new Date(n.getFullYear(),11,25);if(n>x)x.setFullYear(x.getFullYear()+1);return Math.ceil((x-n)/864e5)}
+function th(){const d=document.documentElement;d.dataset.theme=d.dataset.theme==='light'?'dark':'light'}
 function xcd(){const n=new Date(),x=new Date(n.getFullYear(),11,25);if(n>x)x.setFullYear(x.getFullYear()+1);const d=x-n;return[Math.floor(d/864e5),Math.floor(d%864e5/36e5),Math.floor(d%36e5/6e4)]}
 function bar(){U()?go('acc'):openAuth()}
 function canWatch(v){const u=U();if(!u)return'login';if(active(u))return'ok';if(v.red)return'red';return'ok'}
-function head(){const u=U(),t=$('tm'),a=$('au');
- if(!u){t.style.display='none';a.innerHTML='<button onclick="openAuth()">Iniciar sesión</button>';return}
- t.style.display='';if(active(u)){t.className='tag vip';t.textContent='⏱ '+left(u)}else{t.className='tag bad';t.textContent='Sin plan'}
- a.innerHTML=`<button onclick="op('mdU')">⬆ Subir</button> ${u.admin?'<button class="g" onclick="go(\'admin\')">🛠 Admin</button> ':''}<button class="g" onclick="go('acc')">${esc(u.name)}</button>`}
-const card=v=>`<div class="v" onclick="go('watch',${v.id})"><div class="th" style="background:linear-gradient(135deg,${v.col})">${v.src?`<video src="${v.src}" muted></video>`:'▶'}${v.red?'<span class="pb">🔴 RED</span>':''}</div><div class="i"><h4>${esc(v.t)}</h4><p>${esc(v.o)} · ${S(v.id).v} vistas · ${S(v.id).l} 👍</p></div></div>`;
-function render(){head();const m=$('m'),u=U();
- if(view==='home'){const c=xcd(),q=$('q').value.toLowerCase();let l=vids.filter(v=>!S(v.id).hid&&(v.t+v.o+v.c).toLowerCase().includes(q)&&(cat==='Todos'||(cat==='RED'?v.red:v.c===cat)));
-  if(sort==='pop')l=[...l].sort((a,b)=>S(b.id).v-S(a.id).v);
-  m.innerHTML=`<div class="xmas"><div class="xt"><div class="xe">🎅</div><div><b>¡Navidad en RED!</b><small>Comparte la página 100 veces y gana 1 mes del plan mensual 🎁</small></div></div>
-  <div class="cd"><div><b>${c[0]}</b><span>días</span></div><div><b>${c[1]}</b><span>horas</span></div><div><b>${c[2]}</b><span>min</span></div></div>
-  <div class="xs"><div class="bar"><i style="width:${u?u.ref:0}%"></i></div><small>${u?u.ref:0}/100 compartidos</small><button class="gr" onclick="bar()">${u?'Ver mi barra 🎁':'Crear cuenta y ganar 🎁'}</button></div></div>
-  <div class="row" style="margin-bottom:12px"><h2 style="margin:0">Todos</h2><span class="tag">${l.length} videos</span></div><div class="grid">${l.map(card).join('')||'<p>No hay resultados.</p>'}</div>`}
- else if(view==='watch'){const v=vids.find(x=>x.id===curV),r=canWatch(v),s=S(v.id);let lock='';
-  if(s.hid)lock='<h3>⚠ Video en revisión</h3><p>Fue reportado y está oculto hasta que se revise.</p>';
-  else if(r==='login')lock='<h3>Inicia sesión para ver</h3><button onclick="openAuth()">Iniciar sesión</button>';
-  else if(r==='red')lock='<h2>🔴 Contenido RED</h2><p>Este video es exclusivo para miembros con plan activo.</p><button onclick="go(\'plans\')">Desbloquear con un plan</button>';
-  const ok=r==='ok'&&!s.hid;
-  if(ok&&!seen[v.id]){seen[v.id]=1;s.v++;if(u){u.hist=[v.id,...(u.hist||[]).filter(x=>x!==v.id)].slice(0,30)}save()}
-  const liked=u&&(u.liked||[]).includes(v.id),saved=u&&(u.saved||[]).includes(v.id),sub=u&&(u.subs||[]).includes(v.o);
-  m.innerHTML=`<div class="sec"><div><div class="player" id="pl">${ok?(v.src?`<video src="${v.src}" controls autoplay></video>`:`<div class="demo" style="background-image:linear-gradient(120deg,${v.col},#000)">▶ ${esc(v.t)}</div>`):`<div class="lock">${lock}</div>`}</div>
-  <h2>${esc(v.t)} ${v.red?'<span class="tag bad">RED</span>':''}</h2>
-  <div class="row"><div class="av">${esc(v.o[0])}</div><b>${esc(v.o)}</b><button class="${sub?'g':''}" onclick="subs('${esc(v.o)}')">${sub?'Suscrito ✓':'Suscribirse'}</button><span style="flex:1"></span>
-  <button class="${liked?'on':'g'}" onclick="like(${v.id})">👍 ${s.l}</button><button class="g" onclick="share(${v.id})">↗ Compartir (${s.sh})</button><button class="${saved?'on':'g'}" onclick="saveV(${v.id})">${saved?'✓ Guardado':'+ Guardar'}</button><button class="g" onclick="rep(${v.id})">⚑ Reportar</button></div>
-  <div class="box" style="margin-top:12px"><b>${s.v} vistas</b> · ${esc(v.c)}<br><span style="color:var(--mu)">${esc(v.d)}</span>${u&&v.owner===u.email?`<br><a class="l r" onclick="delV(${v.id})">Eliminar mi video</a>`:''}</div>
-  <div class="box"><b>${s.cm.length} comentarios</b><div class="row" style="margin-top:8px"><input id="ci" placeholder="Añade un comentario..." maxlength="300" style="flex:1"><button onclick="addC(${v.id})">Comentar</button></div>
-  ${s.cm.map((c,i)=>`<div class="cm"><div class="av">${esc(c.u[0])}</div><div><b>${esc(c.u)}</b><br>${esc(c.t)}<br><a class="l" onclick="likeC(${v.id},${i})">👍 ${c.l||0}</a>${u&&u.name===c.u?` <a class="l r" onclick="delC(${v.id},${i})">Eliminar</a>`:''}</div></div>`).join('')||'<p style="color:var(--mu)">Sé el primero en comentar.</p>'}</div></div>
-  <div><b>Siguientes</b><br><br>${vids.filter(x=>x.id!==v.id&&!S(x.id).hid).slice(0,6).map(x=>`<div class="rel" onclick="go('watch',${x.id})"><div class="th" style="background:linear-gradient(135deg,${x.col})">${x.red?'🔴':'▶'}</div><div><h5>${esc(x.t)}</h5><p>${esc(x.o)}</p><p>${S(x.id).v} vistas</p></div></div>`).join('')}</div></div>`}
- else if(view==='admin'){if(!u||!u.admin){go('home');return}
-  m.innerHTML=`<div class="box" style="max-width:480px"><h3>🛠 Panel de administrador</h3>Correo del cliente<input id="ad_e" type="email"><br><br>Días a recargar<input id="ad_d" type="number" value="30"><br><br><div class="row"><button onclick="adm('days')">Recargar días</button><button class="gr" onclick="adm('perm')">VIP permanente</button><button class="g" onclick="adm('ban')">Banear</button><button class="g" onclick="adm('unban')">Desbanear</button></div><p id="ad_m"></p></div>`}
- else if(view==='plans'){m.innerHTML=`<h2>🎁 Planes de Navidad</h2><p style="color:var(--mu)">Desbloquea los videos RED y mira sin límite.</p><div class="plans">${PLANS.map(p=>`<div class="pl ${p.id==='m'?'hot':''}"><h3>${p.n}</h3><div class="pr">S/ ${p.p}</div><small>${p.d?p.d+' días ilimitados':'Pago único, para siempre'}</small><br><br><button onclick="buy('${p.id}')">Comprar</button></div>`).join('')}</div><p style="font-size:12px;color:var(--mu)">Pago simulado. Para cobrar de verdad conecta Culqi, Niubiz o Yape.</p>`}
- else if(view==='acc'){if(!u){go('home');return}const link=location.origin+location.pathname+'?ref='+u.code,mine=x=>vids.filter(v=>x.includes(v.id));
-  m.innerHTML=`<div class="sec"><div><div class="box"><h3>Mi cuenta</h3><p>${esc(u.name)} · ${esc(u.email)}</p><p>Estado: ${active(u)?`<span class="tag vip">VIP activo</span> ${left(u)}`:'<span class="tag bad">Sin plan</span>'}</p><button class="g" onclick="logout()">Cerrar sesión</button></div>
-  <div class="box"><h3>🎁 Comparte y gana 1 mes</h3><p>Cada vez que compartes suma 1. Al llegar a 100 recibes 30 días de plan mensual. Cada registro con tu enlace suma 10.</p><div class="bar"><i style="width:${u.ref}%"></i></div><p><b>${u.ref}/100</b></p><input readonly value="${link}" onclick="this.select()"><br><br><div class="row"><button onclick="share(0)">Compartir página</button>${sb?'':'<button class="g" onclick="addRef(U(),10);render()">Simular +10 (demo)</button>'}</div></div></div>
-  <div><div class="box"><h3>Mis videos</h3>${vids.filter(v=>v.owner===u.email).map(v=>`<p>${esc(v.t)} <a class="l r" onclick="delV(${v.id})">Eliminar</a></p>`).join('')||'<p style="color:var(--mu)">Aún no subes videos.</p>'}</div>
-  <div class="box"><h3>Guardados</h3>${mine(u.saved||[]).map(v=>`<p><a class="l" onclick="go('watch',${v.id})">${esc(v.t)}</a></p>`).join('')||'<p style="color:var(--mu)">Nada guardado.</p>'}</div>
-  <div class="box"><h3>Historial</h3>${mine(u.hist||[]).map(v=>`<p><a class="l" onclick="go('watch',${v.id})">${esc(v.t)}</a></p>`).join('')||'<p style="color:var(--mu)">Aún no ves videos.</p>'}</div></div></div>`}
+
+function head(){
+  const u=U(),t=$('tm'),a=$('au');
+  if(!u){t.style.display='none';a.innerHTML='<button onclick="openAuth()">Iniciar sesión</button>';return}
+  t.style.display='';
+  if(active(u)){t.className='tag vip';t.textContent='⏱ '+left(u)}
+  else{t.className='tag bad';t.textContent='Sin plan'}
+  a.innerHTML=`<button onclick="op('mdU')">⬆ Subir</button> ${u.admin?'<button class="g" onclick="go(\'admin\')">🛠 Admin</button> ':''}<button class="g" onclick="go('acc')">${esc(u.name)}</button>`
 }
+
+const card=v=>`<div class="v" onclick="go('watch',${v.id})">
+  <div class="th" style="background:linear-gradient(135deg,${v.col})">
+    ${v.src?`<video src="${v.src}" muted></video>`:'▶'}
+    ${v.red?'<span class="pb">🔴 RED</span>':''}
+  </div>
+  <div class="i">
+    <h4>${esc(v.t)}</h4>
+    <p>${esc(v.o)} · ${S(v.id).v} vistas · ${S(v.id).l} 👍</p>
+  </div>
+</div>`;
+
+function setCat(c){cat=c;render()}
+
+function render(){
+  head();const m=$('m'),u=U();
+  if(view==='home'){
+    const c=xcd(),q=$('q').value.toLowerCase();
+    let l=vids.filter(v=>!S(v.id).hid&&(v.t+v.o+v.c).toLowerCase().includes(q)&&(cat==='Todos'||(cat==='RED'?v.red:v.c===cat)));
+    if(sort==='pop')l=[...l].sort((a,b)=>S(b.id).v-S(a.id).v);
+
+    m.innerHTML=`
+    <!-- BARRA CENTRAL CON LOGO Y NOMBRE ESTILO REFERENCIA -->
+    <section class="hero-brand">
+      <div class="hero-avatar">
+        <img src="logito.jpg" alt="Team Lazarus RED">
+      </div>
+      <div class="hero-pill">PLATAFORMA OFICIAL · SOLO MAYORES DE 18 AÑOS</div>
+      <h1 class="hero-title">
+        <span class="top-w">Bienvenido a</span>
+        <span class="brand-script">𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</span>
+      </h1>
+      <p class="hero-sub">
+        Explora nuestro catálogo exclusivo, sube tus propios videos, acumula compartidos para ganar membresías y desbloquea todo el contenido RED.
+      </p>
+      <div class="hero-btns">
+        <button onclick="document.getElementById('cat-sec').scrollIntoView({behavior:'smooth'})">Explorar catálogo</button>
+        <button class="g" onclick="${u?"op('mdU')":"openAuth()"}">${u?'Subir mi video':'Crear cuenta gratis'}</button>
+      </div>
+      <div class="hero-badges">
+        <div class="h-badge"><b>100%</b> Exclusivo +18</div>
+        <div class="h-badge"><b>Acceso</b> Inmediato por Yape/Plin</div>
+        <div class="h-badge"><b>Planes</b> Desde S/ 20</div>
+      </div>
+    </section>
+
+    <!-- BANNER NAVIDEÑO DE COMPARTIDOS -->
+    <div class="xmas">
+      <div class="xt"><div class="xe">🎅</div><div><b>¡Especial de Navidad en RED!</b><small>Comparte la página 100 veces y gana 1 mes del plan mensual gratis 🎁</small></div></div>
+      <div class="cd"><div><b>${c[0]}</b><span>días</span></div><div><b>${c[1]}</b><span>horas</span></div><div><b>${c[2]}</b><span>min</span></div></div>
+      <div class="xs"><div class="bar"><i style="width:${u?u.ref:0}%"></i></div><small>${u?u.ref:0}/100 compartidos</small><button class="gr" onclick="bar()">${u?'Ver mi barra 🎁':'Crear cuenta y ganar 🎁'}</button></div>
+    </div>
+
+    <!-- CATEGORÍAS -->
+    <div id="cat-sec" class="chips">
+      ${CATS.map(x=>`<button class="${cat===x?'':'g'}" onclick="setCat('${x}')">${x==='RED'?'🔴 RED':x}</button>`).join('')}
+    </div>
+
+    <div class="row" style="margin-bottom:14px">
+      <h2 style="margin:0;font-size:20px">${cat}</h2>
+      <span class="tag">${l.length} videos</span>
+      <span style="flex:1"></span>
+      <button class="g" style="padding:6px 12px;font-size:12.5px" onclick="sort=sort==='rec'?'pop':'rec';render()">Orden: ${sort==='rec'?'Recientes':'Más vistos'}</button>
+    </div>
+
+    <div class="grid">${l.map(card).join('')||'<p style="color:var(--mu)">No hay resultados para tu búsqueda.</p>'}</div>`;
+  }
+  else if(view==='watch'){
+    const v=vids.find(x=>x.id===curV),r=canWatch(v),s=S(v.id);let lock='';
+    if(s.hid)lock='<h3>⚠ Video en revisión</h3><p>Fue reportado y está oculto hasta que se revise.</p>';
+    else if(r==='login')lock='<h3>Inicia sesión para ver</h3><p style="color:var(--mu)">Debes confirmar que eres mayor de 18 años.</p><button onclick="openAuth()">Iniciar sesión</button>';
+    else if(r==='red')lock='<h2>🔴 Contenido RED</h2><p style="color:var(--mu)">Este video es exclusivo para miembros con plan activo.</p><button onclick="go(\'plans\')">Desbloquear con un plan</button>';
+    const ok=r==='ok'&&!s.hid;
+    if(ok&&!seen[v.id]){seen[v.id]=1;s.v++;if(u){u.hist=[v.id,...(u.hist||[]).filter(x=>x!==v.id)].slice(0,30)}save()}
+    const liked=u&&(u.liked||[]).includes(v.id),saved=u&&(u.saved||[]).includes(v.id),sub=u&&(u.subs||[]).includes(v.o);
+    m.innerHTML=`<div class="sec"><div>
+      <div class="player" id="pl">${ok?(v.src?`<video src="${v.src}" controls autoplay></video>`:`<div class="demo" style="background-image:linear-gradient(120deg,${v.col},#000)">▶ ${esc(v.t)}</div>`):`<div class="lock">${lock}</div>`}</div>
+      <h2 style="margin:14px 0 10px">${esc(v.t)} ${v.red?'<span class="tag bad">🔴 RED</span>':''}</h2>
+      <div class="row">
+        <div class="av">${esc(v.o[0])}</div><b>${esc(v.o)}</b>
+        <button class="${sub?'g':''}" onclick="subs('${esc(v.o)}')">${sub?'Suscrito ✓':'Suscribirse'}</button>
+        <span style="flex:1"></span>
+        <button class="${liked?'on':'g'}" onclick="like(${v.id})">👍 ${s.l}</button>
+        <button class="g" onclick="share(${v.id})">↗ Compartir (${s.sh})</button>
+        <button class="${saved?'on':'g'}" onclick="saveV(${v.id})">${saved?'✓ Guardado':'+ Guardar'}</button>
+        <button class="g" onclick="rep(${v.id})">⚑ Reportar</button>
+      </div>
+      <div class="box" style="margin-top:14px"><b>${s.v} vistas</b> · ${esc(v.c)}<br><span style="color:var(--mu)">${esc(v.d)}</span>${u&&v.owner===u.email?`<br><a class="l r" onclick="delV(${v.id})">Eliminar mi video</a>`:''}</div>
+      <div class="box"><b>${s.cm.length} comentarios</b>
+        <div class="row" style="margin-top:10px"><input id="ci" placeholder="Añade un comentario..." maxlength="300" style="flex:1"><button onclick="addC(${v.id})">Comentar</button></div>
+        ${s.cm.map((c,i)=>`<div class="cm"><div class="av">${esc(c.u[0])}</div><div><b>${esc(c.u)}</b><br>${esc(c.t)}<br><a class="l" onclick="likeC(${v.id},${i})">👍 ${c.l||0}</a>${u&&u.name===c.u?` <a class="l r" onclick="delC(${v.id},${i})">Eliminar</a>`:''}</div></div>`).join('')||'<p style="color:var(--mu)">Sé el primero en comentar.</p>'}
+      </div>
+    </div>
+    <div><b>Siguientes videos</b><br><br>${vids.filter(x=>x.id!==v.id&&!S(x.id).hid).slice(0,6).map(x=>`<div class="rel" onclick="go('watch',${x.id})"><div class="th" style="background:linear-gradient(135deg,${x.col})">${x.red?'🔴':'▶'}</div><div><h5>${esc(x.t)}</h5><p>${esc(x.o)}</p><p>${S(x.id).v} vistas</p></div></div>`).join('')}</div></div>`
+  }
+  else if(view==='admin'){
+    if(!u||!u.admin){go('home');return}
+    m.innerHTML=`<div class="box" style="max-width:480px;margin:auto"><h3 style="margin-top:0">🛠 Panel de administrador</h3>Correo del cliente<input id="ad_e" type="email"><br><br>Días a recargar<input id="ad_d" type="number" value="30"><br><br><div class="row"><button onclick="adm('days')">Recargar días</button><button class="gr" onclick="adm('perm')">VIP permanente</button><button class="g" onclick="adm('ban')">Banear</button><button class="g" onclick="adm('unban')">Desbanear</button></div><p id="ad_m"></p></div>`
+  }
+  else if(view==='plans'){
+    m.innerHTML=`<div style="text-align:center;max-width:600px;margin:0 auto 24px">
+      <div class="hero-pill">MEMBRESÍAS VIP</div>
+      <h2 style="margin:6px 0;font-size:28px">Planes 𝕿𝖊𝖆𝖒 𝕷𝖆𝖟𝖆𝖗𝖚𝖘 | RED</h2>
+      <p style="color:var(--mu)">Desbloquea todos los videos RED exclusivos y disfruta sin límites.</p>
+    </div>
+    <div class="plans">${PLANS.map(p=>`<div class="pl ${p.id==='m'?'hot':''}"><h3>${p.n}</h3><div class="pr">S/ ${p.p}</div><small>${p.d?p.d+' días ilimitados':'Pago único, acceso para siempre'}</small><br><br><button style="width:100%" onclick="buy('${p.id}')">Adquirir plan</button></div>`).join('')}</div>
+    <p style="font-size:12.5px;color:var(--mu);text-align:center;margin-top:16px">Activación rápida vía Yape/Plin y WhatsApp directo.</p>`
+  }
+  else if(view==='acc'){
+    if(!u){go('home');return}
+    const link=location.origin+location.pathname+'?ref='+u.code,mine=x=>vids.filter(v=>x.includes(v.id));
+    m.innerHTML=`<div class="sec"><div>
+      <div class="box"><h3 style="margin-top:0">Mi cuenta</h3><p><b>${esc(u.name)}</b> · ${esc(u.email)}</p><p>Estado: ${active(u)?`<span class="tag vip">VIP activo</span> ${left(u)}`:'<span class="tag bad">Sin plan</span>'}</p><button class="g" onclick="logout()">Cerrar sesión</button></div>
+      <div class="box"><h3 style="margin-top:0">🎁 Comparte y gana 1 mes</h3><p style="color:var(--mu)">Cada vez que compartes suma 1. Al llegar a 100 recibes 30 días de plan mensual. Cada registro con tu enlace suma 10.</p><div class="bar"><i style="width:${u.ref}%"></i></div><p><b>${u.ref}/100 compartidos</b></p><input readonly value="${link}" onclick="this.select()"><br><br><div class="row"><button onclick="share(0)">Compartir página</button>${sb?'':'<button class="g" onclick="addRef(U(),10);render()">Simular +10 (demo)</button>'}</div></div>
+    </div>
+    <div>
+      <div class="box"><h3 style="margin-top:0">Mis videos</h3>${vids.filter(v=>v.owner===u.email).map(v=>`<p>${esc(v.t)} <a class="l r" onclick="delV(${v.id})">Eliminar</a></p>`).join('')||'<p style="color:var(--mu)">Aún no subes videos.</p>'}</div>
+      <div class="box"><h3 style="margin-top:0">Guardados</h3>${mine(u.saved||[]).map(v=>`<p><a class="l" onclick="go('watch',${v.id})">${esc(v.t)}</a></p>`).join('')||'<p style="color:var(--mu)">Nada guardado.</p>'}</div>
+      <div class="box"><h3 style="margin-top:0">Historial</h3>${mine(u.hist||[]).map(v=>`<p><a class="l" onclick="go('watch',${v.id})">${esc(v.t)}</a></p>`).join('')||'<p style="color:var(--mu)">Aún no ves videos.</p>'}</div>
+    </div></div>`
+  }
+}
+
 function need(){if(!U()){openAuth();return 1}}
 function like(id){if(need())return;const u=U(),s=S(id);u.liked=u.liked||[];const i=u.liked.indexOf(id);if(i<0){u.liked.push(id);s.l++}else{u.liked.splice(i,1);s.l--}save();render()}
 function saveV(id){if(need())return;const u=U();u.saved=u.saved||[];const i=u.saved.indexOf(id);i<0?u.saved.push(id):u.saved.splice(i,1);save();render()}
@@ -171,57 +628,116 @@ function likeC(id,i){if(need())return;S(id).cm[i].l=(S(id).cm[i].l||0)+1;save();
 function delC(id,i){S(id).cm.splice(i,1);save();render()}
 function delV(id){if(!confirm('¿Eliminar este video?'))return;vids=vids.filter(v=>v.id!==id);go('home')}
 function rep(id){if(need())return;repId=id;op('mdR')}
-function doRep(){const u=U(),s=S(repId),r=$('rr').value;if(s.rep.some(x=>x.e===u.email)){alert('Ya reportaste este video.');cl('mdR');return}
- s.rep.push({e:u.email,r});const grave=s.rep.filter(x=>x.r==='menores'||x.r==='ilegal').length;
- if(grave>=1)s.hid=1;
- const v=vids.find(x=>x.id===repId);if(grave>=3&&v&&v.owner){db.banned[v.owner]=1;alert('Gracias. El video fue ocultado y el usuario será baneado tras la revisión.')}else alert('Gracias. Tu reporte fue enviado al equipo de revisión.');
- save();cl('mdR');render()}
+function doRep(){
+  const u=U(),s=S(repId),r=$('rr').value;
+  if(s.rep.some(x=>x.e===u.email)){alert('Ya reportaste este video.');cl('mdR');return}
+  s.rep.push({e:u.email,r});const grave=s.rep.filter(x=>x.r==='menores'||x.r==='ilegal').length;
+  if(grave>=1)s.hid=1;
+  const v=vids.find(x=>x.id===repId);
+  if(grave>=3&&v&&v.owner){db.banned[v.owner]=1;alert('Gracias. El video fue ocultado y el usuario será baneado tras la revisión.')}
+  else alert('Gracias. Tu reporte fue enviado al equipo de revisión.');
+  save();cl('mdR');render()
+}
 function openAuth(){$('aerr').textContent='';op('mdA')}
 function swAuth(){mode=mode==='login'?'reg':'login';$('at').textContent=mode==='login'?'Iniciar sesión':'Crear cuenta';$('asw').textContent=mode==='login'?'Crear cuenta':'Ya tengo cuenta';$('nw').style.display=$('tk').style.display=mode==='login'?'none':''}
 function age(d){const b=new Date(d),n=new Date();let a=n.getFullYear()-b.getFullYear();if(n<new Date(n.getFullYear(),b.getMonth(),b.getDate()))a--;return a}
-async function doAuth(){const e=$('ae').value.trim().toLowerCase(),p=$('ap').value,n=$('an').value.trim(),er=$('aerr');
- if(!e.includes('@')||p.length<6){er.textContent='Correo válido y contraseña de 6+ caracteres.';return}
- if(mode==='reg'){if(!$('ab').value||age($('ab').value)<18){er.textContent='🔞 Debes ser mayor de 18 años para registrarte.';return}
-  if(!$('ac').checked){er.textContent='Debes aceptar las normas.';return}}
- const rf=new URLSearchParams(location.search).get('ref');
- if(!sb){
-  if(db.banned[e]){er.textContent='🚫 Esta cuenta fue baneada por incumplir las normas.';return}
-  if(mode==='reg'){if(db.users[e]){er.textContent='Ese correo ya existe.';return}
-   db.users[e]={email:e,pw:p,name:n||e.split('@')[0],free:[],exp:0,perm:0,ref:0,code:Math.random().toString(36).slice(2,8)};
-   const o=Object.values(db.users).find(x=>x.code===rf&&x.email!==e);if(o)addRef(o,10)}
-  else if(!db.users[e]||db.users[e].pw!==p){er.textContent='Correo o contraseña incorrectos.';return}
-  db.cur=e}
- else{er.textContent='Procesando...';
-  if(mode==='reg'){const {data,error}=await sb.auth.signUp({email:e,password:p,options:{data:{name:n,dob:$('ab').value,ref:rf}}});
-   if(error){er.textContent=error.message;return}
-   if(!data.session){er.textContent='✉ Revisa tu correo para confirmar la cuenta y luego inicia sesión.';return}}
-  else{const {error}=await sb.auth.signInWithPassword({email:e,password:p});if(error){er.textContent='Correo o contraseña incorrectos.';return}}
-  const r=await loadProfile();if(r==='ban'){er.textContent='🚫 Esta cuenta fue baneada por incumplir las normas.';return}
-  if(!r){er.textContent='No se pudo cargar tu cuenta.';return}}
- save();cl('mdA');render()}
-async function adm(a){const e=$('ad_e').value.trim().toLowerCase(),d=+$('ad_d').value,o=$('ad_m');if(!sb){o.textContent='Conecta Supabase para usar el panel.';return}
- let r;if(a==='days')r=await sb.rpc('admin_recharge',{p_email:e,p_days:d,p_perm:false});else if(a==='perm')r=await sb.rpc('admin_recharge',{p_email:e,p_days:0,p_perm:true});else r=await sb.rpc('admin_ban',{p_email:e,p_ban:a==='ban'});
- o.textContent=r.error?'Error: '+r.error.message:'✔ Listo para '+e}
+async function doAuth(){
+  const e=$('ae').value.trim().toLowerCase(),p=$('ap').value,n=$('an').value.trim(),er=$('aerr');
+  if(!e.includes('@')||p.length<6){er.textContent='Correo válido y contraseña de 6+ caracteres.';return}
+  if(mode==='reg'){
+    if(!$('ab').value||age($('ab').value)<18){er.textContent='🔞 Debes ser mayor de 18 años para registrarte.';return}
+    if(!$('ac').checked){er.textContent='Debes aceptar las normas.';return}
+  }
+  const rf=new URLSearchParams(location.search).get('ref');
+  if(!sb){
+    if(db.banned[e]){er.textContent='🚫 Esta cuenta fue baneada por incumplir las normas.';return}
+    if(mode==='reg'){
+      if(db.users[e]){er.textContent='Ese correo ya existe.';return}
+      db.users[e]={email:e,pw:p,name:n||e.split('@')[0],free:[],exp:0,perm:0,ref:0,code:Math.random().toString(36).slice(2,8)};
+      const o=Object.values(db.users).find(x=>x.code===rf&&x.email!==e);if(o)addRef(o,10)
+    }
+    else if(!db.users[e]||db.users[e].pw!==p){er.textContent='Correo o contraseña incorrectos.';return}
+    db.cur=e
+  }
+  else{
+    er.textContent='Procesando...';
+    if(mode==='reg'){
+      const {data,error}=await sb.auth.signUp({email:e,password:p,options:{data:{name:n,dob:$('ab').value,ref:rf}}});
+      if(error){er.textContent=error.message;return}
+      if(!data.session){er.textContent='✉ Revisa tu correo para confirmar la cuenta y luego inicia sesión.';return}
+    }
+    else{
+      const {error}=await sb.auth.signInWithPassword({email:e,password:p});
+      if(error){er.textContent='Correo o contraseña incorrectos.';return}
+    }
+    const r=await loadProfile();
+    if(r==='ban'){er.textContent='🚫 Esta cuenta fue baneada por incumplir las normas.';return}
+    if(!r){er.textContent='No se pudo cargar tu cuenta.';return}
+  }
+  save();cl('mdA');render()
+}
+async function adm(a){
+  const e=$('ad_e').value.trim().toLowerCase(),d=+$('ad_d').value,o=$('ad_m');
+  if(!sb){o.textContent='Conecta Supabase para usar el panel.';return}
+  let r;
+  if(a==='days')r=await sb.rpc('admin_recharge',{p_email:e,p_days:d,p_perm:false});
+  else if(a==='perm')r=await sb.rpc('admin_recharge',{p_email:e,p_days:0,p_perm:true});
+  else r=await sb.rpc('admin_ban',{p_email:e,p_ban:a==='ban'});
+  o.textContent=r.error?'Error: '+r.error.message:'✔ Listo para '+e
+}
 async function logout(){if(sb)await sb.auth.signOut();db.cur=null;save();go('home')}
-function buy(id){if(need())return;const u=U(),p=PLANS.find(x=>x.id===id);
- if(sb){if(confirm(`Plan ${p.n}: S/ ${p.p}\n\n1) Paga por Yape/Plin al ${YAPE}\n2) Envía tu comprobante por WhatsApp\n3) Activamos tu plan en minutos.\n\n¿Abrir WhatsApp?`))window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(`Hola, quiero el plan ${p.n} (S/ ${p.p}). Mi correo: ${u.email}`),'_blank');return}
- if(!confirm(`Pago simulado de S/ ${p.p} por ${p.n}. ¿Confirmar?`))return;if(!p.d)u.perm=1;else u.exp=Math.max(u.exp||0,Date.now())+p.d*864e5;save();go('acc')}
+function buy(id){
+  if(need())return;const u=U(),p=PLANS.find(x=>x.id===id);
+  if(sb){
+    if(confirm(`Plan ${p.n}: S/ ${p.p}\n\n1) Paga por Yape/Plin al ${YAPE}\n2) Envía tu comprobante por WhatsApp\n3) Activamos tu plan en minutos.\n\n¿Abrir WhatsApp?`))
+      window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(`Hola, quiero el plan ${p.n} (S/ ${p.p}). Mi correo: ${u.email}`),'_blank');
+    return
+  }
+  if(!confirm(`Pago simulado de S/ ${p.p} por ${p.n}. ¿Confirmar?`))return;
+  if(!p.d)u.perm=1;else u.exp=Math.max(u.exp||0,Date.now())+p.d*864e5;
+  save();go('acc')
+}
 function addRef(u,n){u.ref+=n;if(u.ref>=100){u.ref=0;if(!u.perm)u.exp=Math.max(u.exp||0,Date.now())+30*864e5;setTimeout(()=>alert('🎉 ¡100 compartidos! Ganaste 1 mes de plan mensual.'),50)}save()}
-async function share(id){if(need())return;const u=U(),l=location.origin+location.pathname+'?ref='+u.code;if(id)S(id).sh++;
- if(navigator.share)navigator.share({title:'Team Lazarus | RED',url:l}).catch(()=>{});else{try{navigator.clipboard.writeText(l)}catch(e){}alert('Enlace copiado')}
- if(sb){await sb.rpc('add_share');await loadProfile()}else addRef(u,1);render()}
-function doUp(){if(need())return;const u=U(),f=$('uf').files[0],t=$('ut').value.trim();
- if(!f||!t){alert('Elige un video y escribe un título.');return}
- if(!$('ul').checked){alert('Debes confirmar que el video cumple las normas (sin menores ni contenido ilegal).');return}
- vids.unshift({id:Date.now(),t,c:$('uc').value,o:u.name,owner:u.email,red:$('up').checked?1:0,col:COL[0],d:$('ud').value||'Sin descripción.',src:URL.createObjectURL(f)});$('ul').checked=false;cl('mdU');go('home')}
+async function share(id){
+  if(need())return;const u=U(),l=location.origin+location.pathname+'?ref='+u.code;if(id)S(id).sh++;
+  if(navigator.share)navigator.share({title:'Team Lazarus | RED',url:l}).catch(()=>{});
+  else{try{navigator.clipboard.writeText(l)}catch(e){}alert('Enlace copiado')}
+  if(sb){await sb.rpc('add_share');await loadProfile()}else addRef(u,1);
+  render()
+}
+function doUp(){
+  if(need())return;const u=U(),f=$('uf').files[0],t=$('ut').value.trim();
+  if(!f||!t){alert('Elige un video y escribe un título.');return}
+  if(!$('ul').checked){alert('Debes confirmar que el video cumple las normas (sin menores ni contenido ilegal).');return}
+  vids.unshift({id:Date.now(),t,c:$('uc').value,o:u.name,owner:u.email,red:$('up').checked?1:0,col:COL[0],d:$('ud').value||'Sin descripción.',src:URL.createObjectURL(f)});
+  $('ul').checked=false;cl('mdU');go('home')
+}
 function snow(){snowOn=!snowOn;document.querySelectorAll('.sn').forEach(x=>x.style.display=snowOn?'':'none')}
-for(let i=0;i<28;i++){const s=document.createElement('div');s.className='sn';s.textContent=i%5?'❄':'✦';s.style.cssText=`left:${Math.random()*100}vw;font-size:${10+Math.random()*14}px;opacity:${.5+Math.random()*.5};animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*14}s`;document.body.appendChild(s)}
-$('uc').innerHTML=CATS.slice(1,7).map(c=>`<option>${c}</option>`).join('');$('nw').style.display=$('tk').style.display='none';
-// Control de tiempo estricto: revisa cada segundo y bloquea al vencer el plan
-setInterval(()=>{const u=U();if(!u)return;head();
- if(view==='watch'&&!active(u)){const v=vids.find(x=>x.id===curV);if(v&&canWatch(v)!=='ok'){document.querySelectorAll('#pl video').forEach(x=>x.pause());render()}}
- if(view==='acc')render()},1000);
-async function init(){if(sb){try{const {data:{session}}=await sb.auth.getSession();if(session)await loadProfile()}catch(e){}
- setInterval(async()=>{if(db.cur){await loadProfile();head()}},60000)}render()}
+for(let i=0;i<24;i++){
+  const s=document.createElement('div');s.className='sn';s.textContent=i%5?'❄':'✦';
+  s.style.cssText=`left:${Math.random()*100}vw;font-size:${10+Math.random()*12}px;opacity:${.4+Math.random()*.45};animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*14}s`;
+  document.body.appendChild(s)
+}
+$('uc').innerHTML=CATS.slice(2).map(c=>`<option>${c}</option>`).join('');
+$('nw').style.display=$('tk').style.display='none';
+
+setInterval(()=>{
+  const u=U();if(!u)return;head();
+  if(view==='watch'&&!active(u)){
+    const v=vids.find(x=>x.id===curV);
+    if(v&&canWatch(v)!=='ok'){document.querySelectorAll('#pl video').forEach(x=>x.pause());render()}
+  }
+  if(view==='acc')render()
+},1000);
+
+async function init(){
+  if(sb){
+    try{const {data:{session}}=await sb.auth.getSession();if(session)await loadProfile()}catch(e){}
+    setInterval(async()=>{if(db.cur){await loadProfile();head()}},60000)
+  }
+  render()
+}
 init();
-</script></body></html>
+</script>
+</body>
+</html>
